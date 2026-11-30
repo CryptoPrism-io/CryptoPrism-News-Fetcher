@@ -1,0 +1,70 @@
+{
+  "timestamp": "20261130_193633",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796063793,
+    "time_range_start": "2026-11-30 18:36:33",
+    "time_range_end": "2026-11-30 19:36:33"
+  },
+  "total_articles": 16,
+  "unique_sources": 14,
+  "unique_categories": 24,
+  "unique_tags": 35,
+  "body_stats": {
+    "avg_length": 2097.88,
+    "min_length": 116,
+    "max_length": 7539
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-11-30 18:39:30",
+    "newest": "2026-11-30 19:26:45",
+    "time_span_minutes": 47.25
+  },
+  "top_sources": {
+    "CoinOtag": 3,
+    "Cointelegraph": 1,
+    "Bitcoin.com": 1,
+    "CoinDesk": 1,
+    "Bitzo": 1,
+    "NewsBTC": 1,
+    "Kraken Blog": 1,
+    "TimesTabloid": 1,
+    "AMB Crypto": 1,
+    "Decrypt": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 14,
+    "TRADING": 8,
+    "MARKET": 6,
+    "BTC": 6,
+    "BUSINESS": 5,
+    "EXCHANGE": 3,
+    "BLOCKCHAIN": 3,
+    "MACROECONOMICS": 3,
+    "XRP": 2,
+    "ALTCOIN": 2,
+    "BNB": 2,
+    "FIAT": 2,
+    "WALLET": 1,
+    "ZRX": 1,
+    "TECHNOLOGY": 1
+  },
+  "top_tags": {
+    "Crypto News": 4,
+    "News": 4,
+    "Altcoins": 2,
+    "Stablecoins": 2,
+    "Latest News": 1,
+    "Monero (XMR)": 1,
+    "privacy coins": 1,
+    "zcash (ZEC)": 1,
+    "Finance": 1,
+    "Artificial Intelligence": 1,
+    "More News": 1,
+    "Ethereum News": 1,
+    "BitMine": 1,
+    "BMNR": 1,
+    "ETH": 1
+  }
+}
