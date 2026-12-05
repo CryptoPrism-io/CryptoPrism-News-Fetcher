@@ -423,8 +423,12 @@ def update(conn=None):
     )
     upsert_regime(conn, rows)
 
+    newest_row = last_written_date(conn)
+    today = datetime.now(timezone.utc).date()
     if own_conn:
         conn.close()
+    if newest_row is None or (today - newest_row).days > 1:
+        raise RuntimeError(f"ML_REGIME newest row is {newest_row} after the write, today is {today}")
 
     latest = rows[-1]
     log.info(
