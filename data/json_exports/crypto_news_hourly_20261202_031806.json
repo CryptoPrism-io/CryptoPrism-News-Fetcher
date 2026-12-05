@@ -1,0 +1,192 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "14546937",
+      "guid": "https://www.cryptopolitan.com/?p=329644",
+      "published_on": 1796180614,
+      "imageurl": "https://resources.cryptocompare.com/news/43/14546937.jpeg",
+      "title": "Google and Anthropic AI uncover 18-year UEFI flaw as the patch gap widens",
+      "url": "https://www.cryptopolitan.com/google-and-anthropic-ai-uncover-18-year-uefi-flaw-as-the-patch-gap-widens/",
+      "body": "Google and Anthropic have discovered a critical firmware flaw that went unnoticed for 18 years. The flaw is called PXECUTE and was logged as CVE-2026-97631 . It gives attackers the ability to run code on a computer prior to the operating system loading. The discovery exposes a growing challenge for hardware manufacturers and data center operators. Although AI systems can locate security gaps in only a few hours, hardware providers take months to provide updates for firmware flaws. Additionally, attackers continue to harness capabilities of AI tools that have increased dramatically in power. A 2008 spec helper that nobody ever read PXECUTE is a critical security flaw in the network-boot component of the Unified Extensible Firmware Interface (UEFI). The flaw lies in EDK II , an open-source firmware development environment maintained by the TianoCore community. The flaw originates from as far back as April 2008, when developers assigned a buffer of only 504 bytes to store Internet Control Message Protocol (ICMP) error messages during network boot. No part of EDK II actually uses the stored messages. However, the memory of the firmware can be corrupted by oversized messages. TianoCore classified the flaw as critical in its GHSA-99cj-7hg9-mp4m advisory. It has a severity score of 9.5 out of 10 under the Common Vulnerability Scoring System (CVSS) 4.0 . Even systems with Secure Boot are not protected against this particular flaw. Secure Boot is a system feature that prevents untrusted software from loading during startup. However, Google demonstrated that attackers could bypass this feature by exploiting the firmware flaw. Two AI models, one bug, found months apart Google first discovered the flaw in May 2026. It used a firmware security review tool powered by Gemini. Anthropic identified the same flaw in early September 2026 with the use of an unreleased research model. According to Anthropic’s report on November 30 , the model was not only able to identify the flaw. It also came up with a patch, which researchers verified before submitting it to maintainers. The flaw was also discovered by an anonymous chipmaker. In the meantime, the affected version of the EDK II networking package had not had any designated maintainer since mid-2023. Even though several teams had managed to find the vulnerability, pushing the patch through to affected systems turned out to be quite challenging. The fix exists; the firmware does not A fix for PXECUTE was already available by mid-October. However, affected servers still needed firmware updates. On October 15, TianoCore merged the patch (PR #13302), and published its security advisory a week afterwards. The advisory was made public earlier than initially planned. A security patch was accidentally disclosed publicly back on September 28, disrupting the original January 2027 timeline for disclosure. Meanwhile, hardware manufacturers still had to incorporate the patch into their firmware, test the patches, and distribute them to customers. The fixes for all affected systems were not made available at the same time. Microsoft’s Project Mu identified firmware builds containing the fix on October 26. Amazon Linux 2 released a firmware package update on October 30. Supermicro provided model-specific fixes in its advisory on October. However, updates for its older models were only available upon request. HPE released BIOS builds on November 11–13. However, a software package update does not automatically fix the firmware in an underlying physical server. Anthropic says critical firmware updates take a minimum of six to twelve months or more to make their way to a physical server that is already deployed. Until server manufacturers provide the necessary updates, data center operators can take several precautions. They can turn off network boot where it is not needed, isolate networks used to configure servers, and filter oversized ICMP error messages. These measures can make the flaw harder to exploit, but only a firmware patch can fix it. Why discovery now outruns remediation PXECUTE illustrates how AI-assisted vulnerability discovery is outpacing the industry’s ability to develop, test, and deploy security updates. The number of reported vulnerabilities reflects this growing pressure. According to Google Threat Intelligence , monthly vulnerability disclosures more than doubled from 5,045 in January 2026 to 10,740 in August. Microsoft alone addressed more than 1,200 vulnerabilities in November, according to Reuters . Yet rushing to install patches carries risks of its own. Experts have linked rapid patching to recent technology outages, although there is no evidence connecting those disruptions to PXECUTE. The financial stakes are particularly high for the AI infrastructure industry. IDC reported that global AI infrastructure spending reached $121.4 billion in Q2 2026, with servers accounting for 98%. The research firm expects spending to reach $521 billion this year. As companies invest in more servers, keeping their firmware secure without disrupting operations becomes increasingly important. Similar concerns are emerging in decentralized finance. As Cryptopolitan reported , the Fluid protocol suspended decentralized exchange swaps following an AI-assisted security review. Such pressures could drive demand for automated security testing and remediation tools. Google’s Gemini pipeline and an unreleased Anthropic model independently found CVE-2026-97631 (PXECUTE), a critical, 18-year-old flaw in EDK II’s PXE boot code that can corrupt firmware memory and bypass Secure Boot before an OS loads. The patch was merged October 15, but hardware vendors are still shipping fixed BIOS updates piecemeal, and Anthropic expects full deployment to take six to twelve months or more. With AI doubling disclosure rates and IDC projecting $521 billion in 2026 AI-infrastructure spending, the growing gap between finding bugs and shipping fixes is becoming a core cost and risk for every server operator. Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free .",
+      "tags": "News|Anthropic|Google|UEFI",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|TECHNOLOGY|OTHER|RESEARCH|CRYPTOCURRENCY|SECURITY INCIDENTS",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "79378368",
+      "guid": "https://coinpedia.org/?p=593293",
+      "published_on": 1796180420,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Why Did Warren Buffett’s First Wife Leave Him?",
+      "url": "https://coinpedia.org/crypto-live-news/why-did-warren-buffetts-first-wife-leave-him/",
+      "body": "The post Why Did Warren Buffett’s First Wife Leave Him? appeared first on Coinpedia Fintech News Warren Buffett once said the moment his first wife, Susan, left their Omaha home in 1977 was the “biggest mistake I ever made.” He made the admission to author Alice Schroeder for her 2008 biography, The Snowball, according to excerpts reported at the time by the New York Daily News. Buffett said he could have …",
+      "tags": "Short News|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "79376924",
+      "guid": "https://ambcrypto.com/?p=650734",
+      "published_on": 1796180408,
+      "imageurl": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+      "title": "Can Bitcoin recover from 2016’s lows to form a macro bottom on the price charts?",
+      "url": "https://ambcrypto.com/can-bitcoin-recover-from-2016s-lows-to-form-a-macro-bottom-on-the-price-charts/",
+      "body": "A mixed bag really for Bitcoin right now.",
+      "tags": "Bitcoin|News|Social|Trading View|ambcrypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "AMB Crypto",
+        "img": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "lang": "EN"
+      },
+      "source": "ambcrypto"
+    },
+    {
+      "id": "79377247",
+      "guid": "https://en.coinotag.com/google-sued-eight-parents-gemini-ai-schools",
+      "published_on": 1796179860,
+      "imageurl": "https://resources.cryptocompare.com/news/77/79377247.jpeg",
+      "title": "Google Sued by Eight Parents to Strip Gemini AI From 35 Million Students' Tools",
+      "url": "https://en.coinotag.com/google-sued-eight-parents-gemini-ai-schools",
+      "body": "Eight parents sued Google in Texas federal court to strip Gemini AI from tools used by 35 million US students, asking for an injunction, not damages.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "79376816",
+      "guid": "https://coinpedia.org/?p=593291",
+      "published_on": 1796179466,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Why Warren Buffett Ate McDonald’s Almost Every Day",
+      "url": "https://coinpedia.org/crypto-live-news/why-warren-buffett-ate-mcdonalds-almost-every-day/",
+      "body": "The post Why Warren Buffett Ate McDonald’s Almost Every Day appeared first on Coinpedia Fintech News Warren Buffett’s love of McDonald’s became one of the best-known parts of his modest image. Despite a fortune Forbes put at $144.6 billion when he retired, he preferred fast food to fine dining for most of his life. In the 2017 HBO documentary Becoming Warren Buffett, he said he stopped at McDonald’s almost every morning …",
+      "tags": "Short News|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "79375083",
+      "guid": "https://coinpedia.org/?p=593289",
+      "published_on": 1796178759,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "How Did Warren Buffett Make His Money?",
+      "url": "https://coinpedia.org/crypto-live-news/how-did-warren-buffett-make-his-money/",
+      "body": "The post How Did Warren Buffett Make His Money? appeared first on Coinpedia Fintech News Warren Buffett grew rich by buying good businesses at sensible prices and then keeping them for decades, an approach called value investing. He started young. He owned shares by age 11 and was filing tax returns by 13, and Greg Abel recalled that he wrote off his bicycle as a work expense. He launched his …",
+      "tags": "Short News|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "MARKET|REGULATION",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "79375081",
+      "guid": "https://coinpedia.org/?p=593287",
+      "published_on": 1796178531,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Who Was Warren Buffett?",
+      "url": "https://coinpedia.org/crypto-live-news/who-was-warren-buffett/",
+      "body": "The post Who Was Warren Buffett? appeared first on Coinpedia Fintech News Warren Buffett was an American investor and philanthropist, widely regarded as the most successful stock picker in history. He has died at 96. Born in Omaha, Nebraska, in 1930, he was the son of Howard Buffett, a stockbroker who later served in Congress. He showed a talent for money early on, buying his first shares …",
+      "tags": "Short News|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "79373815",
+      "guid": "https://coinpedia.org/?p=593285",
+      "published_on": 1796178406,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Warren Buffett Wife And Children",
+      "url": "https://coinpedia.org/crypto-live-news/warren-buffett-wife-and-children/",
+      "body": "The post Warren Buffett Wife And Children appeared first on Coinpedia Fintech News Warren Buffett leaves behind his wife, Astrid Menks, and three children: Susan, Howard and Peter. Buffett and Menks married in August 2006 on his 76th birthday. His first marriage, to Susan Thompson Buffett, began in 1952 and lasted until she died of a stroke in Wyoming in July 2004, aged 72. The couple lived apart …",
+      "tags": "Short News|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "79372363",
+      "guid": "https://bitcoinworld.co.in/cypherpunk-tennessee-data-center-zcash-hashrate/",
+      "published_on": 1796178003,
+      "imageurl": "https://resources.cryptocompare.com/news/82/default.png",
+      "title": "Cypherpunk Buys $7.95M Tennessee Site to Chase 25% of Zcash",
+      "url": "https://bitcoinworld.co.in/cypherpunk-tennessee-data-center-zcash-hashrate/",
+      "body": "BitcoinWorld Cypherpunk Buys $7.95M Tennessee Site to Chase 25% of Zcash Nasdaq-listed privacy technology firm Cypherpunk Technologies said on Dec. 1 that it completed an all-cash purchase of a 15-megawatt data center in Tennessee from Merkle Standard LLC and a subsidiary for $7.95 million, according to Crypto.news . The facility, where the company has mined Zcash since August, is its first wholly owned piece of digital infrastructure. Cypherpunk Technologies paid $7.95 million for a 15 MW Tennessee data center it had been leasing. The company wants roughly 25% of Zcash’s network hashrate , up from 13.1% in mid-November. The deal lands as Zcash mining has become more crowded. Cointelegraph reported the same $7.95 million figure and described the site as Cypherpunk’s first wholly owned mining location; unlike Crypto.news, it noted the company did not respond to a request for comment before publication and that the announcement carried no updated hashrate figure. Key facts Cypherpunk bought the 15 MW Tennessee facility from Merkle Standard LLC and its subsidiary for $7.95 million in cash, announced Dec. 1. The company’s share of Zcash network hashrate fell from roughly 18% in August to 13.1% as of Nov. 13 as competition grew. It has a letter of intent with Bitmain for Zcash mining equipment worth up to $30 million, backed by a refundable $6 million deposit, with deliveries expected in mid-2027 if completed. Cypherpunk held 341,858.75 ZEC as of Nov. 16, about 2.01% of circulating supply, and aims for at least 5%. In its first 44 days of mining it produced 8,967.29 ZEC, with all-in production costs of $237.46 per ZEC including depreciation. Why the hashrate target is further away than it looks Cypherpunk entered mining in August through a $33.33 million purchase of equipment and hosting agreements from entities affiliated with Winklevoss Capital, financed with a pre-funded warrant covering about 43.29 million shares. With 4.2 gigasolutions per second deployed, it started at roughly 18% of the network. Network hashrate then climbed from about 23 GSol/s in August to 32 GSol/s by Nov. 13, according to the company’s November earnings report. At those competing levels, reaching 25% would require roughly 9.27 GSol/s in total, and Cypherpunk has not disclosed how much extra computing power it plans to install in Tennessee. Owned and hosted sites, split by power costs Kevin Zhang, head of mining at Cypherpunk, said the Tennessee site has historically run above 99% uptime. The company will keep mining at third-party facilities in two other states and allocate machines between owned and hosted sites based on electricity prices, equipment performance and operating conditions. Chief investment officer Will McEvoy framed the purchase as the first step toward bringing more mining in-house, saying privacy needs physical infrastructure and that ownership gives the company control over its power resources and room to pursue business beyond crypto mining. Outside mining, Cypherpunk was named an ecosystem partner for a proposed spot Zcash ETF registered by Winklevoss Asset Services in October, with Gemini as custodian. Why it matters Cypherpunk is tying a public-company treasury strategy to control of the mining that produces its coins: it keeps mined ZEC rather than selling, so a smaller hashrate share means slower accumulation toward its 5% supply goal. The purchase also shifts part of its cost base from third-party hosting fees to direct control of a 15 MW site, which matters when electricity is the main variable in mining economics. For context, Zcash has had a turbulent stretch: it fell 42% in November after a sharp earlier rally. Market snapshot Zcash traded at $865 (₹80,013) on Dec. 1, up 11.0% in 24 hours and 18.7% over seven days, with a market cap of $14.12 billion and 24-hour volume of $1.05 billion, per CoinPaprika data timestamped 19:58 UTC. What to watch Two disclosures will test the 25% target: how much additional computing power Cypherpunk commits to the Tennessee site, and whether the Bitmain letter of intent converts into a completed order when deliveries are scheduled for mid-2027. Frequently Asked Questions How much did Cypherpunk pay for the Tennessee data center? Cypherpunk paid $7.95 million in cash to Merkle Standard LLC and its subsidiary, according to reporting by Crypto.news and Cointelegraph. What share of the Zcash network does Cypherpunk mine now? Cypherpunk said in its third-quarter results that its fleet accounted for about 13.1% of network hashrate as of Nov. 13, down from roughly 18% in August. How much Zcash does Cypherpunk hold? The company reported holding 341,858.75 ZEC as of Nov. 16, equal to about 2.01% of Zcash’s circulating supply. Does Cypherpunk have a deal to buy more Zcash mining hardware? It has a letter of intent with Bitmain for equipment worth up to $30 million and paid a refundable $6 million deposit. Deliveries are expected in mid-2027 if the transaction is completed. This post Cypherpunk Buys $7.95M Tennessee Site to Chase 25% of Zcash first appeared on BitcoinWorld .",
+      "tags": "Mining|Cypherpunk|data centers|MINING|ZEC",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|MARKET|MINING|ZEC|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin World",
+        "img": "https://resources.cryptocompare.com/news/82/default.png",
+        "lang": "EN"
+      },
+      "source": "bitcoinworld"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796177886,
+    "time_range_start": "2026-12-02 02:18:06",
+    "time_range_end": "2026-12-02 03:18:06"
+  }
+}
