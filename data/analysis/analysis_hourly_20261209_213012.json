@@ -1,0 +1,67 @@
+{
+  "timestamp": "20261209_213012",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796848212,
+    "time_range_start": "2026-12-09 20:30:12",
+    "time_range_end": "2026-12-09 21:30:12"
+  },
+  "total_articles": 8,
+  "unique_sources": 7,
+  "unique_categories": 16,
+  "unique_tags": 18,
+  "body_stats": {
+    "avg_length": 1458.38,
+    "min_length": 146,
+    "max_length": 4729
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-09 20:34:31",
+    "newest": "2026-12-09 21:12:51",
+    "time_span_minutes": 38.33
+  },
+  "top_sources": {
+    "CoinOtag": 2,
+    "Crypto Potato": 1,
+    "Cointelegraph": 1,
+    "Decrypt": 1,
+    "Bitcoin.com": 1,
+    "Cryptopolitan": 1,
+    "Coinpaper": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 6,
+    "BTC": 3,
+    "BUSINESS": 3,
+    "TECHNOLOGY": 2,
+    "EXCHANGE": 1,
+    "BNB": 1,
+    "XRP": 1,
+    "MACROECONOMICS": 1,
+    "BLOCKCHAIN": 1,
+    "FIAT": 1,
+    "ARKM": 1,
+    "ETH": 1,
+    "ASIA": 1,
+    "MARKET": 1,
+    "RESEARCH": 1
+  },
+  "top_tags": {
+    "Crypto News": 3,
+    "AA News": 1,
+    "social": 1,
+    "SocialFB": 1,
+    "Bitcoin ETF": 1,
+    "Ripple (XRP) ETF": 1,
+    "Latest News": 1,
+    "": 1,
+    "Coins": 1,
+    "Regulation & Legal": 1,
+    "France": 1,
+    "Mixers": 1,
+    "privacy coin": 1,
+    "Tech": 1,
+    "a16z": 1
+  }
+}

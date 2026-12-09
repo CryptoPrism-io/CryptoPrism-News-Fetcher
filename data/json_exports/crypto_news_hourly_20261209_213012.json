@@ -1,0 +1,172 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "80215523",
+      "guid": "https://en.coinotag.com/binance-81500-bitcoin-btc-three-day-inflows-two-year-high",
+      "published_on": 1796850771,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80215523.jpeg",
+      "title": "Binance Receives 81,500 Bitcoin (BTC) in Three Days, a Two-Year Inflow High",
+      "url": "https://en.coinotag.com/binance-81500-bitcoin-btc-three-day-inflows-two-year-high",
+      "body": "Roughly 81,500 Bitcoin (BTC) flowed into Binance in three days, a two-year inflow high, as ETF redemptions hit $1.8B and order book depth thinned.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|EXCHANGE|BNB|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80214776",
+      "guid": "https://cryptopotato.com/?p=1455930",
+      "published_on": 1796850317,
+      "imageurl": "https://resources.cryptocompare.com/news/27/80214776.jpeg",
+      "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding",
+      "url": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
+      "body": "Institutional flows into spot crypto exchange-traded funds have shown a sharp divergence as markets have been hit by heavy volatility over the past few weeks. While spot Bitcoin ETFs have finally snapped a lengthy slump with consecutive green days, Ripple ETFs continue to face selling pressure. The shift comes ahead of the Federal Reserve’s interest rate decision later today (December 9) and following a major sell-off witnessed last weekend. Breaking the Outflow Streak Spot Bitcoin ETFs have posted two green days in a row for the first time since late October, signaling a notable shift in institutional investor behavior. Net inflows reached $214 million on December 7 and climbed to $418 million on December 8, with Fidelity once again attracting the most capital among issuers. Spot BTC ETFs, Source: SoSoValue This rebound comes right after a brutal stretch for the products. As CryptoPotato recently reported , spot BTC ETFs suffered roughly $1.8 billion in net outflows last week, making their second-worst weekly performance on record, behind only a previous correction in February 2025. Moreover, November was a devastating month for these investment vehicles, with investors pulling nearly $6.2 billion. Ahead of today’s Fed interest rate decision , institutions appear to be warming back up to BTC, buying back in even as macro uncertainty remains elevated. Heavy Bleeding for XRP ETFs The picture looks much weaker on the altcoin side, where spot XRP exchange-traded funds have recorded two consecutive red days. After a rough start to the business week, these products saw $17.6 million in net outflows on December 8, marking their worst single-day performance in over nine months, dating back to March 9. Spot XRP ETFs, Source: SoSoValue Most of the selling came from Franklin Templeton’s fund, which accounted for $13.77 million of the total withdrawals. Still, the broader picture is far from a total collapse. Despite the recent pullback and reduced appetite from institutional investors, spot XRP ETFs have held onto $1.76 billion in cumulative net inflows since they first launched, meaning most of the capital that entered these investment vehicles earlier on has remained in place. The post Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding appeared first on CryptoPotato .",
+      "tags": "AA News|Crypto News|social|SocialFB|Bitcoin ETF|Ripple (XRP) ETF",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|BUSINESS|XRP|MACROECONOMICS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Crypto Potato",
+        "img": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+        "lang": "EN"
+      },
+      "source": "cryptopotato"
+    },
+    {
+      "id": "80214114",
+      "guid": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
+      "published_on": 1796849693,
+      "imageurl": "https://resources.cryptocompare.com/news/16/80214114.jpeg",
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "body": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
+      "tags": "Latest News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cointelegraph",
+        "img": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "lang": "EN"
+      },
+      "source": "cointelegraph"
+    },
+    {
+      "id": "80214036",
+      "guid": "https://en.coinotag.com/el-salvador-bitcoin-btc-reserve-7859-btc",
+      "published_on": 1796849428,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80214036.jpeg",
+      "title": "Arkham Data Shows El Salvador's Bitcoin (BTC) Reserve at 7,859 BTC",
+      "url": "https://en.coinotag.com/el-salvador-bitcoin-btc-reserve-7859-btc",
+      "body": "El Salvador's Bitcoin reserve reached 7,859.37 BTC and on-chain data shows its lowest-priced buy since March 2024. The IMF says donations fund it.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|FIAT|ARKM|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80213373",
+      "guid": "https://decrypt.co/?p=384923",
+      "published_on": 1796849164,
+      "imageurl": "https://resources.cryptocompare.com/news/44/80213373.jpeg",
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "body": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+      "tags": "|Coins",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ETH|TECHNOLOGY|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Decrypt",
+        "img": "https://images.cryptocompare.com/news/default/decrypt.png",
+        "lang": "EN"
+      },
+      "source": "decrypt"
+    },
+    {
+      "id": "80213124",
+      "guid": "https://news.bitcoin.com/?p=878940",
+      "published_on": 1796849100,
+      "imageurl": "https://resources.cryptocompare.com/news/14/80213124.jpeg",
+      "title": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users",
+      "url": "https://news.bitcoin.com/regulation-and-legal/french-bill-seeks-5-year-prison-terms-privacy-coin-mixer-users/",
+      "body": "French lawmakers propose five-year prison sentences, €375,000 fines for crypto privacy transactions, and mandatory self-custody wallet disclosures.",
+      "tags": "Regulation & Legal|France|Mixers|privacy coin",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin.com",
+        "img": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+        "lang": "EN"
+      },
+      "source": "bitcoin.com"
+    },
+    {
+      "id": "80212958",
+      "guid": "https://www.cryptopolitan.com/?p=331591",
+      "published_on": 1796848515,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80212958.jpeg",
+      "title": "Kaon launches with $265M to build AI-driven speech brain implants",
+      "url": "https://www.cryptopolitan.com/kaon-launches-with-265m-to-build-ai-driven-speech-brain-implants/",
+      "body": "Kaon, founded by neurosurgeon Eddie Chang and engineer Peng Cong, raised $265 million in financing on December 9 to launch its business. Andreessen Horowitz (a16z) and UC Investments were the round’s top contributors. The company plans to create a brain-computer interface that helps patients in daily activities by using research on decoding speech. A wireless implant paired with adaptive decoding models A brain-computer interface (BCI) interprets signals in the brain and translates them into instructions that are then used for communicating or controlling devices. There are different techniques for reading brain signals, based on how the systems are designed. Kaon is working on a wireless, fully implantable device that captures signals from the cortical surface of the brain. This is different from intracortical implants, where electrodes are pushed into the brain. Cortical-surface implants are able to record signals without piercing the brain tissue. Both approaches have trade-offs when it comes to quality of the recorded signal and potential risk during the surgical procedure. To translate the neural signals into actual speech, Kaon will pair its implants with AI models that will adapt to each patient. The company wants to conduct a trial starting in 2027 if they receive regulatory permission. Whether their plan is going to provide better safety or more accurate results will have to be seen. From one-second brain-to-voice to a sellable product A study published in Nature Neuroscience in 2025 showed that the brain signals of a severely paralyzed person can be translated into speech in real time. About one second following the person’s attempt to speak, the system started producing speech that resembled the person’s speech pattern before becoming paralyzed. While the study underpins the scientific principles of Kaon’s technology, the company will still need to prove the technology works in trials with patients. Where the advantage moves next Competitive BCI development is not only restricted to implantable components. Companies can enjoy more competitive advantages through neural datasets, adaptive AI models, and faster calibration timelines. According to Frost & Sullivan , accurate neural decoding and the ability to adapt to individual patients will help shape the industry’s commercial prospects. Kaon’s ultimate aim is to tackle depression, chronic pain, and obsessive-compulsive disorder (OCD). However, these remain research targets and have not yet been validated as medical interventions. $1.22 billion chasing nine rounds Well before Kaon officially began its operations, BCI developers had begun gathering significant capital backing. The 2026 Global BCI Landscape Report by Qinnovate showed that up until October 20, there were nine disclosed funding rounds which had raised $1.22 billion. The four biggest deals represented 83% of the entire amount. As the report says, “Capital is outrunning evidence.” According to Fortune Business Insights, the global BCI market is anticipated to grow from $295.5 million in 2026 to $960.8 million by 2034, with a CAGR of 15.9%. While investor sentiment is strong, it is not necessarily linked to increased commercial demand. Neuralink’s trial and China’s approved implant While Kaon prepares for clinical testing, other BCI developers are reaching regulatory milestones. As Cryptopolitan previously reported , Neuralink announced FDA authorization for its LINK pivotal study on November 25. The authorization allows clinical testing, not commercial sales. China has moved further toward commercialization. Its regulator approved NEO, an implant designed to restore hand function, as a Class III medical device on March 13. By mid-November, seven Chinese provinces had reported 12 commercial NEO implantations. Meanwhile, a Beijing government report placed the number of BCI companies worldwide at 1,175 in 2026, up from more than 800. Kaon’s $265M brain implant funding and the global BCI market race Clinical proof, reimbursement and data security still stand between Kaon and a market Despite its substantial funding, Kaon must demonstrate that its implant is safe and effective over the long term before securing commercial approval. Frost & Sullivan identifies reimbursement and clinical adoption as major considerations. Developers must also protect sensitive neural data, while healthcare providers need trained surgeons and facilities equipped to implant and maintain the devices. The industry’s growth will depend not only on better implants and AI models but also on whether healthcare systems can make these treatments safe, affordable, and accessible. If you're reading this, you’re already ahead. Stay there with our newsletter .",
+      "tags": "Tech|a16z|Kaon",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|BUSINESS|MARKET|RESEARCH|NEO",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80212486",
+      "guid": "https://coinpaper.com/40161/amd-acquires-robotec-ai-to-challenge-nvidia-in-physical-ai-and-robotics",
+      "published_on": 1796848471,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "AMD Acquires Robotec.ai to Challenge Nvidia in Physical AI and Robotics",
+      "url": "https://coinpaper.com/40161/amd-acquires-robotec-ai-to-challenge-nvidia-in-physical-ai-and-robotics",
+      "body": "Key takeaways AMD acquires Polish robotics simulation developer Robotec.ai Acquisition expands AMD's capabilities beyond traditional AI computing Robotics software becomes another competitive battleground for chipmakers Advanced Micro Devices ( NASDAQ: AMD ) has acquired Warsaw-based robotics simulation developer Robotec.ai, expanding its presence in physical artificial intelligence as competition with Nvidia extends beyond data centers and conventional AI accelerators. The acquisition, announced on December 7 , combines Robotec.ai's simulation expertise with AMD's computing hardware. The financial terms of the transaction were not disclosed. The deal represents another step in AMD's strategy to challenge Nvidia's dominance in AI computing by expanding its software and hardware ecosystem into emerging applications. AMD Expands Into Physical AI and Autonomous Robotics Unlike generative AI applications that primarily produce digital content, physical AI systems interact with their surroundings through sensors, motors and autonomous decision-making capabilities. Developing these systems requires extensive testing under different environmental conditions before deployment. Virtual simulations allow engineers to identify potential failures, evaluate hardware configurations and refine autonomous behavior without repeatedly testing expensive physical prototypes. Robotec.ai specializes in integrating commercial and open-source simulation tools, including digital twins, physics-based environments and hardware-in-the-loop testing. AMD intends to use these capabilities to help robotics developers evaluate how different computing architectures affect system performance, energy consumption and responsiveness. The acquisition complements AMD's broader physical AI strategy. In July, the company introduced its Kria AI Robotics Developer Platform, combining central processing units, graphics processors, neural processing units and programmable hardware. This integrated approach could help AMD address computing requirements that extend beyond the capabilities of conventional AI accelerators. AMD Challenges Nvidia's Established Robotics Ecosystem Nvidia has already established an extensive physical AI ecosystem through its Isaac robotics software, Omniverse simulation infrastructure and Jetson Thor computing platforms. Its Isaac Sim framework enables developers to simulate robotic behavior, generate synthetic training data and evaluate autonomous systems before real-world deployment. Nvidia has also introduced a humanoid robot reference design combining Jetson Thor hardware with its Isaac GR00T software. Robotec.ai could help AMD strengthen an area where Nvidia already possesses considerable technological infrastructure: the software connecting virtual environments with real-world robotic systems. As demonstrated by the growing competition between custom AI chips and Nvidia GPUs , semiconductor competition increasingly depends on developer tools, software compatibility and integration rather than computing performance alone. Robotics Could Open Another Revenue Opportunity for AMD AMD has already expanded its presence in large-scale AI infrastructure through partnerships involving major technology companies. Its participation in OpenAI's 457-megawatt data center agreement illustrates its growing exposure to traditional AI workloads. Physical AI could provide an additional avenue for expansion across industrial automation, autonomous vehicles, logistics and humanoid robotics. Unlike data center applications, robotic systems must frequently perform computing tasks within strict power, latency and physical size constraints. These requirements could create demand for AMD's broader portfolio of embedded and adaptive computing products.",
+      "tags": "News|Technology",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|TECHNOLOGY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796848212,
+    "time_range_start": "2026-12-09 20:30:12",
+    "time_range_end": "2026-12-09 21:30:12"
+  }
+}
