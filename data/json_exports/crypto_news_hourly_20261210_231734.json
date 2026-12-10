@@ -1,0 +1,172 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "80304971",
+      "guid": "https://coinpaper.com/40227/why-don-t-central-banks-simply-buy-xrp-for-international-payments",
+      "published_on": 1796944221,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "Why Don't Central Banks Simply Buy XRP for International Payments?",
+      "url": "https://coinpaper.com/40227/why-don-t-central-banks-simply-buy-xrp-for-international-payments",
+      "body": "Key takeaways IMF accounting standards exclude unbacked cryptocurrencies from official reserves XRP introduces market risks that complicate central bank adoption Payment infrastructure adoption does not require central bank ownership XRP was designed to facilitate cross-border payments without requiring financial institutions to maintain large balances in multiple foreign currencies. Its settlement speed and ability to connect fragmented currency markets raise an important question: why don't central banks simply purchase XRP themselves? According to the International Monetary Fund , global foreign exchange reserves reached $13.22 trillion in the second quarter of 2026, with the US dollar accounting for 56.7% of the total. Even a small allocation from central banks could represent substantial demand for XRP. However, the requirements governing sovereign reserves differ fundamentally from those of commercial payment infrastructure. XRP Does Not Meet Traditional Reserve Asset Requirements Central banks maintain foreign reserves to support currency stability, meet international financial obligations and provide emergency liquidity during periods of economic stress. The IMF's reserve management guidelines prioritize capital preservation and liquidity over investment returns. Moreover, the IMF's updated BPM7 accounting framework excludes cryptocurrencies without corresponding financial liabilities from official reserve assets. Unlike government bonds or bank deposits, XRP does not represent a contractual claim against an institution obligated to repay its value. This distinction complicates its potential classification within sovereign reserve portfolios. Although monetary gold also lacks an issuer liability, it receives specific recognition under international reserve accounting standards. XRP's potential role as a global bridge currency therefore does not automatically make it eligible as an official reserve asset. How Much Risk Would Central Banks Assume by Holding XRP? Consider a hypothetical central bank managing $100 billion in foreign exchange reserves. Allocating 1% of its portfolio to XRP would create a $1 billion cryptocurrency position. A 30% decline in XRP would reduce that investment by $300 million, while a 50% correction would generate a $500 million valuation loss. Recent deterioration in XRP liquidity highlights another challenge. Market capitalization does not measure how much an institution can purchase or liquidate without significantly affecting prices. Central banks must retain access to their assets precisely when financial markets are under stress. An asset experiencing falling prices and deteriorating liquidity simultaneously could undermine that objective. XRP Can Facilitate Payments Without Central Banks Holding It Ripple's On-Demand Liquidity documentation describes XRP as an intermediary that connects different fiat currencies during international transactions. Commercial banks and payment providers can potentially access this infrastructure through regulated intermediaries rather than maintaining permanent cryptocurrency positions themselves. Such arrangements could reduce some of the funding requirements associated with traditional correspondent banking , although liquidity provision and currency conversion costs would remain. Central banks are also developing competing infrastructure. The BIS-led Project Agorá has demonstrated how tokenized commercial bank deposits and central bank reserves can facilitate cross-border settlement without requiring an independent cryptocurrency. This creates a significant distinction between blockchain adoption and XRP adoption .",
+      "tags": "News|Crypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "FIAT|MARKET|XRP|MACROECONOMICS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    },
+    {
+      "id": "80305335",
+      "guid": "https://www.cryptopolitan.com/?p=331900",
+      "published_on": 1796943869,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80305335.jpeg",
+      "title": "Waters reclaims House Financial Services chair as US crypto rules face a test",
+      "url": "https://www.cryptopolitan.com/waters-reclaims-house-financial-services-chair-as-us-crypto-rules-face-a-test/",
+      "body": "Maxine Waters will lead the House Financial Services Committee in the next Congress. She beat fellow Democrat Sean Casten with a vote of 153 to 107 on Thursday, December 10. With Democrats likely to have a majority in both chambers, the focus is likely to turn to scrutiny of the President’s cryptocurrency ventures rather than on new digital asset laws. A 153-107 vote and a one-term promise Waters, who is 88 years old, has been serving in the US Congress since 1991. She headed the Committee from 2019 to 2023. Additionally, she has led the Democrats in the Committee since 2013. According to DLA Piper , Waters received backing from the Congressional Black Caucus, Congressional Hispanic Caucus and all but a few senior Democratic committee members. Waters has said that she will serve one more term as chair of the panel’s Democratic Caucus. Waters gained 58.8% of the vote even in the midst of the calls within the Democratic Party for generational changes. Ethics first, market structure later Senator Waters wants the first bill related to crypto introduced by the committee to deal with ethics and conflicts of interest. The idea is consistent with her general concerns regarding protecting consumers and Trump’s own interests in crypto. Waters has spoken out against both the GENIUS Act and the CLARITY Act. She said in an opinion piece on July 14, 2025 : “But the reality is that they would be passing bills written by and for the crypto industry.” The US Senate was not able to pass the CLARITY Act on September 15, 2026. Disagreements on the bill’s ethics provisions may result in further delays. This is especially likely, assuming Senator Elizabeth Warren , a long-standing champion of stricter crypto regulation, became chair of the Senate Banking Committee. The Senate Banking Committee developed, modified and passed a version of the CLARITY Act in May 2026. What a durable rulebook is worth Crypto businesses need rules that stay the same even when there is a change in administration. Often regulatory policies can change when a new administration takes office. JPMorgan analysts raised this concern, saying: “For now, the crypto industry has to rely on a patchwork of regulatory actions that could be overturned in as soon as two years, if a Democrat wins the White House.” The GENIUS Act offers more legal certainty for stablecoin issuers. The law is expected to take effect on January 18, 2027. There are indications that Congress could spend a good deal of the beginning of 2027 in implementing the stablecoin law as well as in holding hearings into potential conflicts of interest tied to the crypto sector. Any discussions on new rules to regulate the wider crypto market may not get back on track until towards the end of that year. This leaves lawmakers limited time to come to an agreement before the next presidential election in 2028. Maxine Waters’ 153-107 victory and the US crypto regulation timeline Support that is not policy consensus Waters has received endorsements from lawmakers, civil rights groups, unions, and financial industry groups. But such endorsements need not imply support for her approach to the regulation of crypto. According to House voting records , the CLARITY Act passed with a vote of 294 to 134 on July 17, 2025. All 216 voting Republicans expressed support for the bill. Meanwhile, only 78 out of 212 Democrats voted in favor of it. Casten voted against the bill. With only 36.8% of voting Democrats in favor, incoming leadership is likely to be facing internal party disagreement. As Cryptopolitan previously reported , Waters also led Democratic scrutiny of the SEC over dropped crypto enforcement cases. A global race while Washington debates According to the Chainalysis report published on October 14, 2026, in the last 12 months until July 1, 2026, the value of the US cryptocurrency economy was $2.78 trillion, which is a drop of 2.2% from the previous year. Meanwhile, Chainalysis recorded annual institutional-platform growth of 94% in Singapore and 87% in Hong Kong . An October 9, 2026, IMF staff report estimated that gross cross-border USDT and USDC flows reached $6.3 trillion in 2025. As the global crypto market develops, businesses must decide where to invest and expand. Prolonged legislative uncertainty in Washington could give markets with more established regulatory frameworks a competitive advantage. Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free .",
+      "tags": "Regulation|News|Democrats|House Financial Services|Maxine Waters|US",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|MARKET|REGULATION|USDC|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80304487",
+      "guid": "https://ambcrypto.com/?p=651924",
+      "published_on": 1796943628,
+      "imageurl": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+      "title": "Venice Token to halve emissions – Can VVV crypto hit $40 next?",
+      "url": "https://ambcrypto.com/venice-token-to-slash-annual-emissions-in-half-by-march-as-vvv-rallies-10-12-for-the-day/",
+      "body": "VVV emissions will drop from 2 million to 1 million tokens per year, in three stages that end in March, 2027.",
+      "tags": "Altcoin|Analysis|HideCryptopanic|News|Social|Trading View|ambcrypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ALTCOIN|MARKET|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "AMB Crypto",
+        "img": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "lang": "EN"
+      },
+      "source": "ambcrypto"
+    },
+    {
+      "id": "80304632",
+      "guid": "https://en.coinotag.com/bitcoin-btc-longs-72-of-13-77b-q4-liquidations",
+      "published_on": 1796943053,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80304632.jpeg",
+      "title": "Bitcoin (BTC) Longs Take 72% of $13.77B in Quarterly Liquidations",
+      "url": "https://en.coinotag.com/bitcoin-btc-longs-72-of-13-77b-q4-liquidations",
+      "body": "Bitcoin futures long liquidations reached $9.97 billion in Q4 2026, 72% of the $13.77 billion total, while open interest rose 9% after the crash.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80303525",
+      "guid": "https://coinpaper.com/40225/game-stop-stock-plunges-9-after-announcing-600-million-share-offering",
+      "published_on": 1796942717,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "GameStop Stock Plunges 9% After Announcing 600 Million Share Offering",
+      "url": "https://coinpaper.com/40225/game-stop-stock-plunges-9-after-announcing-600-million-share-offering",
+      "body": "Key takeaways GameStop could sell up to 600 million additional shares Full issuance could increase outstanding shares by approximately 119% Offering proceeds could support GameStop's proposed acquisition of eBay GameStop ( NYSE: GME ) shares plunged nearly 9% in extended trading on December 10 after the video game retailer disclosed plans to sell up to 600 million additional shares through an at-the-market equity offering. The announcement comes just two days after GameStop released its third-quarter financial results, revealing that it had completely liquidated its Bitcoin holdings. GameStop Could Raise More Than $15 Billion Through Share Sales According to its December 10 prospectus supplement , GameStop may sell up to 600 million shares through Jefferies under its at-the-market offering program. Unlike a conventional fixed-price offering, the arrangement allows GameStop to sell shares gradually at prevailing market prices. The company is not obligated to issue the entire authorized amount. GameStop had approximately 504.9 million outstanding shares as of December 3, according to its latest quarterly SEC filing . Full utilization of the offering would increase that figure to approximately 1.105 billion. Based on the December 9 closing price of $25.33, selling all 600 million shares would theoretically generate $15.2 billion in gross proceeds, before commissions and other expenses. The announcement reverses the positive sentiment previously associated with GameStop's lower dilution outlook earlier this year. GameStop Pursues eBay Acquisition After Exiting Bitcoin The equity offering could provide additional financing for GameStop's proposed acquisition of eBay, a transaction that would fundamentally transform the retailer's business. In May, GameStop submitted a $55.5 billion acquisition proposal , offering $125 per eBay share through a combination of cash and stock. Although eBay's board rejected the proposal, GameStop subsequently accumulated approximately 43.4 million eBay shares, representing a 9.9% ownership stake valued at $5.3 billion as of October 31. The company also held $5.2 billion in cash, cash equivalents and short-term debt securities at the end of the quarter. GameStop's recent exit from Bitcoin further illustrates its changing capital allocation strategy. The company sold approximately 3,858 BTC for $328.7 million, while additional Bitcoin was delivered to settle options contracts. However, the new financing arrangement does not guarantee that the proposed eBay acquisition will proceed. GameStop Stock Outlook: Can Acquisition Growth Offset Dilution? GameStop's latest quarterly results demonstrate substantial improvements in its core operations despite declining overall sales. Operating income increased from $41.3 million to $163.7 million, while collectibles sales rose 47% to $376.6 million. Nevertheless, overall revenue declined 9.1% to $746 million. Investor concerns surrounding GameStop's financing strategy are not unprecedented. Its previous convertible debt offering also triggered a significant negative stock market reaction.",
+      "tags": "News|Stocks",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|BUSINESS|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    },
+    {
+      "id": "80302820",
+      "guid": "https://news.bitcoin.com/?p=879015",
+      "published_on": 1796942100,
+      "imageurl": "https://resources.cryptocompare.com/news/14/80302820.jpeg",
+      "title": "Nasdaq Takes Aim at OKXICE With Issuer-Backed Tokenized Stock Trading Venue",
+      "url": "https://news.bitcoin.com/finance/nasdaq-takes-aim-okxice-issuer-backed-tokenized-stock-trading-venue/",
+      "body": "Nasdaq is putting issuers in control of stock tokenization, taking a different approach from rival OKXICE following widespread corporate backlash.",
+      "tags": "Finance|Kraken|nasdaq|stocks|tokenization",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|EXCHANGE|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin.com",
+        "img": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+        "lang": "EN"
+      },
+      "source": "bitcoin.com"
+    },
+    {
+      "id": "80303185",
+      "guid": "https://en.coinotag.com/amd-stock-closes-down-6-9-percent-at-407-45",
+      "published_on": 1796941681,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80303185.jpeg",
+      "title": "AMD Closes Down 6.9% at $407.45 as Megacap Tech Slides",
+      "url": "https://en.coinotag.com/amd-stock-closes-down-6-9-percent-at-407-45",
+      "body": "AMD closed Thursday down 6.9% at $407.45 after sliding from an intraday high of $446.50, while Nvidia fell 5.5% amid broad megacap weakness.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80302989",
+      "guid": "https://en.coinotag.com/crowdstrike-ai-tool-artex-290-targets",
+      "published_on": 1796941421,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80302989.jpeg",
+      "title": "CrowdStrike Says AI Tool Helped Chinese Hackers Hit 290 Targets",
+      "url": "https://en.coinotag.com/crowdstrike-ai-tool-artex-290-targets",
+      "body": "CrowdStrike says the China-linked Vapor Panda group used a free AI hacking tool to hit 290 organizations in nearly 60 countries for under $3,000 in compute.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796941054,
+    "time_range_start": "2026-12-10 22:17:34",
+    "time_range_end": "2026-12-10 23:17:34"
+  }
+}

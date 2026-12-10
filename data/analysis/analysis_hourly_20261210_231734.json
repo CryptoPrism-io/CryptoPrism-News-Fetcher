@@ -1,0 +1,64 @@
+{
+  "timestamp": "20261210_231734",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1796941054,
+    "time_range_start": "2026-12-10 22:17:34",
+    "time_range_end": "2026-12-10 23:17:34"
+  },
+  "total_articles": 8,
+  "unique_sources": 5,
+  "unique_categories": 14,
+  "unique_tags": 20,
+  "body_stats": {
+    "avg_length": 1490.75,
+    "min_length": 109,
+    "max_length": 4472
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-10 22:23:41",
+    "newest": "2026-12-10 23:10:21",
+    "time_span_minutes": 46.67
+  },
+  "top_sources": {
+    "CoinOtag": 3,
+    "Coinpaper": 2,
+    "Cryptopolitan": 1,
+    "AMB Crypto": 1,
+    "Bitcoin.com": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 6,
+    "MARKET": 4,
+    "BTC": 2,
+    "BUSINESS": 2,
+    "TRADING": 2,
+    "OTHER": 2,
+    "FIAT": 1,
+    "XRP": 1,
+    "MACROECONOMICS": 1,
+    "ASIA": 1,
+    "REGULATION": 1,
+    "USDC": 1,
+    "ALTCOIN": 1,
+    "EXCHANGE": 1
+  },
+  "top_tags": {
+    "News": 4,
+    "Crypto News": 3,
+    "Crypto": 1,
+    "Regulation": 1,
+    "Democrats": 1,
+    "House Financial Services": 1,
+    "Maxine Waters": 1,
+    "US": 1,
+    "Altcoin": 1,
+    "Analysis": 1,
+    "HideCryptopanic": 1,
+    "Social": 1,
+    "Trading View": 1,
+    "ambcrypto": 1,
+    "Stocks": 1
+  }
+}
