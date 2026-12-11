@@ -1,0 +1,56 @@
+{
+  "timestamp": "20261211_234853",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797029333,
+    "time_range_start": "2026-12-11 22:48:53",
+    "time_range_end": "2026-12-11 23:48:53"
+  },
+  "total_articles": 7,
+  "unique_sources": 4,
+  "unique_categories": 10,
+  "unique_tags": 12,
+  "body_stats": {
+    "avg_length": 1124.86,
+    "min_length": 126,
+    "max_length": 3747
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-11 22:56:56",
+    "newest": "2026-12-11 23:45:00",
+    "time_span_minutes": 48.07
+  },
+  "top_sources": {
+    "CoinOtag": 3,
+    "Coinpaper": 2,
+    "Bitcoin.com": 1,
+    "CoinDesk": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 5,
+    "BTC": 4,
+    "SPONSORED": 2,
+    "BUSINESS": 2,
+    "REGULATION": 2,
+    "DIGITAL ASSET TREASURY": 2,
+    "OTHER": 1,
+    "MACROECONOMICS": 1,
+    "TECHNOLOGY": 1,
+    "RESEARCH": 1
+  },
+  "top_tags": {
+    "Crypto News": 3,
+    "News": 2,
+    "Featured": 1,
+    "Bitcoin (BTC)": 1,
+    "Bitcoin Miners": 1,
+    "dormant bitcoin": 1,
+    "dormant wallets": 1,
+    "Satoshi Nakamoto": 1,
+    "Finance": 1,
+    "Look-Ahead 2027": 1,
+    "Feature": 1,
+    "Technology": 1
+  }
+}
