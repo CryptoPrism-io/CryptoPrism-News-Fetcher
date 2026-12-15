@@ -1,0 +1,62 @@
+{
+  "timestamp": "20261215_022516",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797297916,
+    "time_range_start": "2026-12-15 01:25:16",
+    "time_range_end": "2026-12-15 02:25:16"
+  },
+  "total_articles": 9,
+  "unique_sources": 5,
+  "unique_categories": 12,
+  "unique_tags": 17,
+  "body_stats": {
+    "avg_length": 1755.22,
+    "min_length": 66,
+    "max_length": 6227
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-15 01:29:53",
+    "newest": "2026-12-15 02:11:14",
+    "time_span_minutes": 41.35
+  },
+  "top_sources": {
+    "Cryptopolitan": 3,
+    "CoinOtag": 3,
+    "Bitcoin.com": 1,
+    "AMB Crypto": 1,
+    "Cointelegraph": 1
+  },
+  "top_categories": {
+    "BUSINESS": 3,
+    "MARKET": 3,
+    "OTHER": 3,
+    "CRYPTOCURRENCY": 3,
+    "BTC": 2,
+    "MACROECONOMICS": 2,
+    "TRADING": 2,
+    "FIAT": 2,
+    "TECHNOLOGY": 1,
+    "SPONSORED": 1,
+    "BLOCKCHAIN": 1,
+    "EXCHANGE": 1
+  },
+  "top_tags": {
+    "Crypto News": 3,
+    "Economy": 1,
+    "JPMorgan": 1,
+    "Featured": 1,
+    "Bitcoin (BTC)": 1,
+    "bitcoin etf": 1,
+    "Global News": 1,
+    "News": 1,
+    "Social": 1,
+    "Trading View": 1,
+    "Business": 1,
+    "Tempo": 1,
+    "Visa CLI": 1,
+    "Latest News": 1,
+    "Tech": 1
+  }
+}
