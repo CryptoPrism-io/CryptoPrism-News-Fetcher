@@ -1,0 +1,192 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "80726673",
+      "guid": "https://news.bitcoin.com/?p=879293",
+      "published_on": 1797387600,
+      "imageurl": "https://resources.cryptocompare.com/news/14/80726673.jpeg",
+      "title": "Which Blockchains Are Quantum-Ready: Grayscale Shows What’s Live",
+      "url": "https://news.bitcoin.com/featured/which-blockchains-are-quantum-ready-grayscale-shows-whats-live/",
+      "body": "Grayscale's 25-entry chart maps crypto's quantum defenses, from Bitcoin's wallet proposals to protections some users can already turn on.",
+      "tags": "Featured|Blockchain|grayscale|Quantum",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|BTC|SPONSORED|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin.com",
+        "img": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+        "lang": "EN"
+      },
+      "source": "bitcoin.com"
+    },
+    {
+      "id": "80726996",
+      "guid": "https://www.cryptopolitan.com/?p=332967",
+      "published_on": 1797387519,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80726996.jpeg",
+      "title": "TSMC picks site for its $22.6 billion Texas chip campus",
+      "url": "https://www.cryptopolitan.com/tsmc-brazos-county-texas-22-6-billion-campus/",
+      "body": "Taiwan Semiconductor Manufacturing Co. (TSMC), the world’s largest contract chipmaker, plans to build a $22.6 billion chip manufacturing site in Brazos County, southeast Texas. Governor Greg Abbott announced the project as TSMC expands its advanced chip production in the US. Plant location and production plans The plant will be built near College Station in southeast Texas, where Texas A&M University is located. The first phase will create 2,099 jobs, KBTX reported , citing Abbott’s office. TSMC plans to make logic chips using 2-nanometer or better technology. These chips are used in AI systems, powerful computers and mobile devices. TSMC is Nvidia’s main chip supplier. Its other customers include Apple, AMD, Broadcom and Qualcomm. The AI and crypto industries depend on a few TSMC production lines for chips used to train AI models and handle demanding blockchain and AI tasks. The new Texas plant will help increase the supply of these chips in the US. Texas’ incentive package for TSMC Texas offered TSMC over $261 million in grants. The state offered $230 million through the Texas Semiconductor Innovation Fund and $31.485 million through the Texas Enterprise Fund. The second grant includes a $30,000 bonus for hiring veterans. The fund rewards companies that meet certain targets and are also considering other states. The project also qualifies for the state’s Jobs, Energy, Technology, and Innovation (JETI) program. However, Abbott’s office did not say exactly whether he had signed the agreement. Abbott said Texas has a strong global reputation for manufacturing. He added that the investment would have a lasting impact and improve national security by strengthening the US chip supply chain, according to KXXV. State approvals and pending decisions Brazos County commissioners met privately for about an hour before voting to allow County Manager Trevor Lansdown to deal directly with TSMC. All commissioners voted in favor. The project was listed as “Project Ad Astra” on the agenda. Commissioner Kacal said the agreement allows Lansdown to discuss terms with TSMC in private and present them to commissioners. No vote has been held on TSMC’s request for county tax breaks. College Station’s city council approved a similar agreement. Mayor Bob Yancy stated that it was a nondisclosure agreement. The city said it had not signed any deal covering development or financial incentives. TSMC Chairman and CEO C.C. Wei said the company plans to expand in the area for years to come. “We are committed to expand in Brazos County, Texas, responsibly and sustainably, for generations to come,” Wei said, according to KBTX. Residents split over location and tax breaks Local residents were divided over the project. Supporters welcomed the new jobs, tax revenue and links to Texas A&M University. Ismail Hozain, who runs the College Station nonprofit Starforge, said nearly all the engineers his program trains leave the area. He added that TSMC coming in could help them stay. Others were unhappy with the location. Brazos County resident Cynthia Wiley said she was against the chosen site, not TSMC. Renee Britten, a fifth-generation farmer, asked commissioners to “protect the long-term investments of the people who already call Brazos County home.” Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free .",
+      "tags": "News|TSMC",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|BUSINESS|REGULATION|TECHNOLOGY|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80727186",
+      "guid": "https://en.coinotag.com/upbit-report-1-million-gpus-279-trillion-years-bitcoin-keys",
+      "published_on": 1797387381,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80727186.jpeg",
+      "title": "Upbit Report: 1 Million GPUs Need 279 Trillion Years to Crack Bitcoin (BTC) Keys",
+      "url": "https://en.coinotag.com/upbit-report-1-million-gpus-279-trillion-years-bitcoin-keys",
+      "body": "Upbit operator Dunamu says 1 million GPUs would need 279 trillion years to crack a Bitcoin private key, with 99.3% of user assets held in cold storage.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|EXCHANGE|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80726155",
+      "guid": "https://en.coinotag.com/bitcoin-btc-etfs-50-billion-net-inflows-since-launch-schiff",
+      "published_on": 1797386598,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80726155.jpeg",
+      "title": "US Bitcoin (BTC) ETFs Hold $50 Billion Net Inflows Since Launch",
+      "url": "https://en.coinotag.com/bitcoin-btc-etfs-50-billion-net-inflows-since-launch-schiff",
+      "body": "US spot Bitcoin (BTC) ETFs hold about $50 billion in net inflows despite a 65% drawdown, while Peter Schiff warns of a $25,000 bitcoin price by year-end.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80725485",
+      "guid": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
+      "published_on": 1797386133,
+      "imageurl": "https://resources.cryptocompare.com/news/16/80725485.jpeg",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "body": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+      "tags": "Latest News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ETH|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cointelegraph",
+        "img": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "lang": "EN"
+      },
+      "source": "cointelegraph"
+    },
+    {
+      "id": "80725138",
+      "guid": "https://en.coinotag.com/alibaba-executive-half-owned-firm-nvidia-chip-smuggling",
+      "published_on": 1797385397,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80725138.jpeg",
+      "title": "Alibaba (BABA) Executive's Half-Owned Firm Named in NVIDIA Chip Smuggling Probe",
+      "url": "https://en.coinotag.com/alibaba-executive-half-owned-firm-nvidia-chip-smuggling",
+      "body": "A company half-owned by a senior Alibaba (BABA) executive served as a major computing-services customer of firms tied to the suspected smuggling of NVIDIA chips into China, according to a report pu...",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80724608",
+      "guid": "https://www.cryptopolitan.com/?p=332960",
+      "published_on": 1797385382,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80724608.jpeg",
+      "title": "New York Times expands its AI content deal with Google",
+      "url": "https://www.cryptopolitan.com/new-york-times-ai-content-deal-google/",
+      "body": "The New York Times announced an expanded licensing deal with Google that allows the company to use its licensed content in AI products. The deal comes as the publisher continues to sue other tech companies for allegedly using its work without permission or payment. What Google gets under the deal The deal allows Google to use existing Times articles to train its AI models, create real-time AI summaries and show parts of articles across its products. It is set to run for several years, but neither company has shared its actual value. A Google spokesperson told The Washington Post that the company pays for access to news content and the rights to use it as it tests new AI features that help people find news. The Times stated that the new AI deal fits its strategy of working with companies that recognize the value of its journalism. More than 400 publications worldwide are now part of Google’s News AI test program, according to the company. Axios, CNN, the Financial Times and Forbes recently joined. The Times is among the largest publishers to reach a deal with Google rather than sue the company. Licensing deals and legal battles This is the Times’ second generative AI licensing deal. The first was with Amazon in May 2025. The deal was reportedly worth about $20 million a year. Meanwhile, the Times has sued several AI companies. On December 7, it sued SpaceXSI , the AI unit of Elon Musk’s SpaceX, in a federal court in San Francisco. The Times claims Grok copied millions of its articles without permission or payment. The publisher is seeking billions of dollars in damages. It also wants the court to order the company to destroy Grok models trained on its articles. The Times also filed a copyright lawsuit against OpenAI and Microsoft in December 2023. It has also brought separate claims against Perplexity. Closing the doors to free scraping The Times is signing licensing deals while limiting access to its content. It told developers it would shut down its public APIs and delete all existing access keys on January 4. The Times also joined the Standards for Publisher Usage Rights coalition in October. The group wants rules to stop AI companies from making money from news content without paying publishers. Pageviews from Google Search have dropped 34% over the past year, according to Engadget. This helps explain why publishers want AI companies to pay for their content as AI tools reduce visits to news websites. Google and the Times signed an earlier deal on February 6, 2023. The agreement covered several years and included content sharing, subscriptions, Subscribe with Google and Google Ad Manager, Forbes Middle East reported. The smartest crypto minds already read our newsletter. Want in? Join them .",
+      "tags": "Tech|Google|New York TImes",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "REGULATION|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80724658",
+      "guid": "https://en.coinotag.com/anthropic-signs-15-year-lease-55mw-sydney-data-center",
+      "published_on": 1797384998,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80724658.jpeg",
+      "title": "Anthropic Signs $1.9 Billion 15-Year Lease for 55MW Sydney Data Center",
+      "url": "https://en.coinotag.com/anthropic-signs-15-year-lease-55mw-sydney-data-center",
+      "body": "Anthropic has taken the entire IC3 SuperWest data center in Sydney on a 15-year exclusive lease, a contract valued at roughly $1.9 billion that makes the…",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80723761",
+      "guid": "https://coinpaper.com/40515/apple-stock-is-up-22-in-2026-despite-the-ai-selloff-what-s-next-for-aapl",
+      "published_on": 1797384783,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "Apple Stock Is Up 22% in 2026 Despite the AI Selloff: What's Next for AAPL?",
+      "url": "https://coinpaper.com/40515/apple-stock-is-up-22-in-2026-despite-the-ai-selloff-what-s-next-for-aapl",
+      "body": "Key takeaways Apple stock remains up approximately 22% in 2026 despite the broader AI market selloff. AAPL declined 3.8% during November's market rout, compared with approximately 9% for the S&P 500. Apple's options market implies a price movement of approximately 6% through January 15, 2027. Apple ( NASDAQ: AAPL ) has emerged as one of the more resilient major technology stocks during the recent artificial intelligence market selloff. Despite adopting a more measured approach to AI infrastructure investment than several competitors, Apple stock has gained approximately 22% in 2026, according to a December 15 options market analysis. Apple Stock Outperforms the S&P 500 During the AI Selloff During the trading week ended November 20, Apple shares declined approximately 3.8%, compared with a roughly 9% drop in the S&P 500. The 5.2-percentage-point difference highlights Apple's relative resilience during a period of significant market uncertainty, although its shares remain approximately 7% below their levels before the November selloff. Apple's business model differs substantially from those of AI infrastructure providers, whose valuations increasingly depend on continued data center expansion and semiconductor demand. While companies such as Amazon face growing scrutiny over their AI infrastructure spending , Apple continues to generate revenue through hardware sales, subscriptions and digital services. According to Apple's latest quarterly financial results , the company completed its fiscal 2026 fourth quarter on September 26, with investors now looking toward the performance of its holiday-season product sales. Apple's Options Market Is Sending an Unusual Signal A December 15 analysis by options specialist Julia Spina found that Apple's options market had priced its recent volatility more accurately than options linked to the broader S&P 500. Implied volatility measures the magnitude of future price fluctuations anticipated by options markets, while realized volatility reflects the movements that subsequently occur. Apple's implied volatility stands at approximately 28%, near the middle of its range for 2026. Its options market is also pricing a movement of approximately 6% through January 15. Using a reference share price of approximately $331, that implies an illustrative range of roughly $311 to $351. However, implied volatility does not predict whether Apple shares will rise or fall, and actual price movements could extend beyond that range. Apple Stock Forecast: What Comes Next for AAPL in 2027? Apple's performance heading into 2027 will depend on whether consumer demand, services revenue and AI-enabled product upgrades can support its valuation. The company's more measured approach to AI investment could reduce its exposure to some of the financing pressures facing data center operators, particularly as alternative financing arrangements become increasingly important across the technology sector. However, Apple remains vulnerable to weaker consumer spending and rising borrowing costs following the Federal Reserve's December rate increase . The next quarterly earnings report could provide greater clarity regarding holiday-season iPhone sales, services growth and the commercial impact of Apple's artificial intelligence initiatives.",
+      "tags": "News|Stocks",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|MARKET|TECHNOLOGY|TRADING|MACROECONOMICS",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797384662,
+    "time_range_start": "2026-12-16 01:31:02",
+    "time_range_end": "2026-12-16 02:31:02"
+  }
+}

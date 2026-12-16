@@ -1,0 +1,61 @@
+{
+  "timestamp": "20261216_023102",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797384662,
+    "time_range_start": "2026-12-16 01:31:02",
+    "time_range_end": "2026-12-16 02:31:02"
+  },
+  "total_articles": 9,
+  "unique_sources": 5,
+  "unique_categories": 14,
+  "unique_tags": 12,
+  "body_stats": {
+    "avg_length": 1147.44,
+    "min_length": 137,
+    "max_length": 3355
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-16 01:33:03",
+    "newest": "2026-12-16 02:20:00",
+    "time_span_minutes": 46.95
+  },
+  "top_sources": {
+    "CoinOtag": 4,
+    "Cryptopolitan": 2,
+    "Bitcoin.com": 1,
+    "Cointelegraph": 1,
+    "Coinpaper": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 6,
+    "BTC": 3,
+    "ASIA": 2,
+    "BUSINESS": 2,
+    "REGULATION": 2,
+    "TECHNOLOGY": 2,
+    "TRADING": 2,
+    "OTHER": 2,
+    "BLOCKCHAIN": 1,
+    "SPONSORED": 1,
+    "EXCHANGE": 1,
+    "ETH": 1,
+    "MARKET": 1,
+    "MACROECONOMICS": 1
+  },
+  "top_tags": {
+    "Crypto News": 4,
+    "News": 2,
+    "Featured": 1,
+    "Blockchain": 1,
+    "grayscale": 1,
+    "Quantum": 1,
+    "TSMC": 1,
+    "Latest News": 1,
+    "Tech": 1,
+    "Google": 1,
+    "New York TImes": 1,
+    "Stocks": 1
+  }
+}
