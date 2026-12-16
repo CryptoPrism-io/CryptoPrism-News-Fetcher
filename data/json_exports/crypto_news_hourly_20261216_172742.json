@@ -1,0 +1,452 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "80778312",
+      "guid": "https://decrypt.co/?p=385247",
+      "published_on": 1797441302,
+      "imageurl": "https://resources.cryptocompare.com/news/44/80778312.jpeg",
+      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "body": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
+      "tags": "Business",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|REGULATION",
+      "source_info": {
+        "name": "Decrypt",
+        "img": "https://images.cryptocompare.com/news/default/decrypt.png",
+        "lang": "EN"
+      },
+      "source": "decrypt"
+    },
+    {
+      "id": "80778306",
+      "guid": "https://www.cryptopolitan.com/?p=333138",
+      "published_on": 1797441283,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80778306.jpeg",
+      "title": "Avalanche Treasury expands Galaxy loan to $15 million, doubles buyback to $20 million",
+      "url": "https://www.cryptopolitan.com/avat-expands-galaxy-loan-doubles-buyback/",
+      "body": "Avalanche Treasury (AVAT), the Nasdaq-listed treasury company that holds AVAX for public investors, has announced that it has raised its stock buyback ceiling to $20 million. The company also mentioned in the same filing that it has added to its collateralized loan from Galaxy, raising it to $15 million. A bigger loan at a lower rate, repayable later According to the SEC filing that was made on December 16, a wholly owned AVAT subsidiary first borrowed $10 million on July 10 at an annual fee of 10.5%. It has now added to its existing principal, bringing everything to $15 million. However, the annual rate got reduced to 9.95%, and the repayment date was moved from January 10, 2027, to June 10, 2027. AVAT said that it plans to use the funds for general corporate purposes, which could include working capital and further share repurchases. Buybacks continue while the stock sits below AVAX value AVAT’s board authorized $10 million for its share buyback program on August 24, 2026. By December 14, the board approved another $10 million, bringing the total authorization to $20 million. AVAT has bought back about 4.6 million Class A shares at an average price of $1.07 since the inception of the program till December 11. The purchases that were done in the fourth quarter came at a lower price. The firm bought 1.72 million shares at $0.96 per share. The rates were higher in the previous quarter, with each share going for an average of $1.14, with AVAT buying 2.89 million shares then. In November, AVAT’s CEO Bart Smith said, “Buying back our stock below the value of our AVAX holdings is one of the most direct ways we can create value for shareholders.” The board is not obliged to spend the full $20 million. Will AVAT be staking 100% of pledged AVAX? The revised loan loosens how AVAT can handle the AVAX it posts as security. Where the subsidiary could previously stake 75% of the collateral, it may now stake all of the tokens pledged on December 10. The portion of the AVAX collateral that can be staked under the latest amendment has risen from 75% to up to 100%. The tokens that are added later to meet a margin call are to be treated differently. Per the filing, they are to stay unstaked, unbonded and instantly available unless Galaxy agrees otherwise in writing. The pledged AVAX is kept in segregated custody by Anchorage Digital Bank. This is done to protect Galaxy’s first priority claim, while AVAT retains the staking rewards those tokens earn. From a $675 million SPAC merger to balance-sheet cleanup AVAT reached public markets on June 11 through a $675 million merger with Mountain Lake Acquisition Corp. However, its debut on the market was relatively rough, as its shares closed down 38.1% at $1.85 on day one. By early July, the stock had fallen by about 73% from that opening close. Since then, the company has been reworking its balance sheet. The proceeds from the first Galaxy loan were used to retire an earlier FalconX credit line. In a November 5 statement , AVAT said that it had repaid FalconX in full during the third quarter. AVAT also sold about 2.08 million locked AVAX to the Avalanche Foundation for $15 million. It held 13.31 million AVAX as of the end of the third quarter, with about 91% of its AVAX staked. The smartest crypto minds already read our newsletter. Want in? Join them .",
+      "tags": "Business|AVAT|avax|FalconX|Galaxy Digital",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "AVAX|BUSINESS|REGULATION|DIGITAL ASSET TREASURY|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80777953",
+      "guid": "https://cryptodaily.co.uk/2026/12/anthony-pompliano-says-btc-wont-recover-until-the-fed-signals-aggressive-rate-cuts",
+      "published_on": 1797441054,
+      "imageurl": "https://resources.cryptocompare.com/news/75/80777953.jpeg",
+      "title": "Anthony Pompliano Says BTC Won't Recover Until the Fed Signals Aggressive Rate Cuts",
+      "url": "https://cryptodaily.co.uk/2026/12/anthony-pompliano-says-btc-wont-recover-until-the-fed-signals-aggressive-rate-cuts",
+      "body": "Three Things to Know Anthony Pompliano said Bitcoin is unlikely to recover until the Fed signals aggressive rate cuts. The daily chart shows deeply oversold momentum, yet sellers still control the trend. The first resistance at $51,000 now decides whether any bounce has real legs. Bitcoin investor Anthony Pompliano tied the coin's recovery to one trigger. He said prices are unlikely to turn until the Federal Reserve signals aggressive rate cuts. That view lands as Bitcoin extends a steep monthly slide and quantum computing worries add to the selling. Traders now face a simple question. Can an oversold bounce hold before policy help arrives? Pompliano Puts the Fed Ahead of Quantum Fixes and the Halving Pompliano named three catalysts for a recovery on the Scott Melker podcast. He listed Federal Reserve rate cuts, quantum-resistant security upgrades and the next halving. He ranked rate cuts as the most important factor in the near term. The central bank's next meetings fall in January, March and April 2027. That puts the earliest possible signal weeks away. Quantum computing fears have added to the selling. Coinbase's head of cryptography said a successful quantum attack would cause far bigger problems for phones, computers and finance. Researchers have worked on solutions for decades, the executive added. StoneX analyst Mark Palmer counted more than 45 quantum-related initiatives from crypto firms within a few weeks. He expects more updates into January 2027. The halving, expected in 2028, sits too far out to lift prices now. The head of Franklin Crypto at Franklin Templeton said crypto could lead the next market recovery as AI reshapes the internet. Better regulatory clarity also helps, the executive said. A 34% Month Leaves Bitcoin $16K Short of Its 50-Day Line Bitcoin (BTC) daily price with the nearest support (green) and resistance (red). Source: TradingView Bitcoin traded near $43,000 today, down about 3% since midnight UTC. The coin has lost roughly 34% over the past 30 days. Selling picked up speed this week. Bitcoin fell about 10% over seven days, and today's drop shows buyers have not stepped in. Each leg lower has come faster than the last. The 50-day moving average, which tracks the average closing price over that period, sits near $59,000. That puts the price about $16,000 below it. A moving average above the price tends to act as a ceiling, and this one hangs far overhead. Higher still, the 200-day average sits near $70,000. Bitcoin would need to rally more than 60% just to touch it. When price trades under both long averages, and the shorter one sits below the longer one, traders read the trend as firmly down. Sellers would keep the upper hand until price reclaims at least the 50-day. That gap also measures the size of the job Pompliano assigns to the Fed. A signal of aggressive cuts would need to undo a month of heavy losses. RSI at 26 Awaits a Fed Signal to Matter The Relative Strength Index, or RSI, a 0 to 100 gauge of momentum, reads 26. Anything under 30 counts as oversold. That tells traders the selling has run hard and may be stretched. Momentum offers a second hint of fatigue. The MACD, a tool that compares short and longer price trends, has crossed above its signal line. In plain terms, the downside push is losing force even as prices keep falling. The broader trend has not changed hands. Trend-strength readings confirm a real trend, and sellers still lead it. Fading momentum inside a strong downtrend often produces only a pause. Oversold readings can also linger for weeks. Without fresh buyers, Bitcoin can stay pinned in that zone and grind lower. Pompliano's view points to the missing trigger, so any bounce may lack the fuel to last. $51K Tests Pompliano's Wait for the Fed Call The chart marks no support below the current price, so a further drop has no clear reference point. Traders will only find one once buyers show up and hold a level. Overhead, the first resistance sits at $51,000, roughly 19% above today's price. That level is the natural target for any oversold relief rally. A break above it would open the way to the next resistance at $57,000. Even that higher cap sits below the 50-day line. A move through both levels would ease the pressure but leave the downtrend in place. A rejection there would fit Pompliano's case, showing buyers still lack conviction. In that case, the market would likely keep waiting for the Fed's January meeting before committing to a real recovery. Relief Toward $51K or New Lows Through December 19 Bullish: The oversold bounce holds and Bitcoin posts a daily close above $51,000. That would put $57,000 in reach as the next target. A close back under $43,000 would cancel this setup. Bearish: Sellers reject the price below $51,000 and push it under the $43,000 area. With no charted floor beneath, the slide could run further before buyers find a level. A daily close above $51,000 would invalidate this view. Waiting on January Means Rallies Stay Suspect Without a Fed hint of aggressive cuts, any bounce counts as relief inside a trend sellers still run. A lasting turn likely needs a policy shift first. The risk runs the other way too. With no charted floor below, a hawkish surprise or a fresh quantum scare could deepen losses quickly. Disclaimer: This article is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.",
+      "tags": "Bitcoin|Crypto Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|MARKET|TRADING|MACROECONOMICS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Crypto Daily",
+        "img": "https://resources.cryptocompare.com/news/75/default.png",
+        "lang": "EN"
+      },
+      "source": "cryptodaily"
+    },
+    {
+      "id": "80778123",
+      "guid": "https://en.coinotag.com/eutelsat-iris2-military-grade-encryption-starshield-pledge",
+      "published_on": 1797441046,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80778123.jpeg",
+      "title": "Eutelsat Pledges Military-Grade Encryption for €15.6 Billion IRIS2 Network",
+      "url": "https://en.coinotag.com/eutelsat-iris2-military-grade-encryption-starshield-pledge",
+      "body": "Eutelsat's chief executive says Europe's IRIS2 network will eventually carry Starshield-grade encryption, amid limits on Ukraine's Starshield links.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "OTHER",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80777689",
+      "guid": "https://en.bitcoinsistemi.com/is-history-repeating-itself-in-bitcoin-past-cycles-under-scrutiny/",
+      "published_on": 1797441011,
+      "imageurl": "https://resources.cryptocompare.com/news/81/80777689.jpeg",
+      "title": "Is History Repeating Itself in Bitcoin? Past Cycles Under Scrutiny!",
+      "url": "https://en.bitcoinsistemi.com/is-history-repeating-itself-in-bitcoin-past-cycles-under-scrutiny/",
+      "body": "As the leading cryptocurrency Bitcoin (BTC) continues to move away from its all-time high, similarities between past bear markets and the current decline have resurfaced. Crypto analyst Quinten François argued that by comparing Bitcoin’s price movements over the past four years, the current period resembles periods in the past that investors later viewed as buying opportunities. According to the data shared by the analyst, the periods during which Bitcoin experienced declines from peak to trough in past cycles are as follows: 2013-2015: 84.9% decrease – 406 days. 2017-2018: 83.4% decrease – 364 days. 2021-2022: 76.7% decrease – 378 days. 2025-2026: 65.5% decrease – 425 days (as of December 5). Bitcoin’s price movements in past four-year cycles. Bitcoin’s dips and rises are becoming progressively smaller. Examining past cycles reveals that not only have Bitcoin’s rates of decline decreased, but the rates of increase between successive historical highs have also progressively decreased. The percentage increases in Bitcoin’s new highs compared to its previous all-time high are as follows: 2013-2017: 1.595 percent 2017-2021: 252 percent 2021-2025: 85 percent In the current cycle, it took 425 days for Bitcoin to reach its lowest daily closing level recorded on December 5th. Thus, the time elapsed from the peak to the low surpassed that of the previous three major bear markets. While past cycles show Bitcoin’s ability to recover after sharp declines, there isn’t enough evidence yet to say that the current bear market is over. Extreme Fear Continues in the Crypto Market The cryptocurrency market’s Fear and Greed Index rose to 6 points today. Despite this increase, the index, which closed at 5 points yesterday, remains in the extreme fear zone. Crypto Fear and Greed Index: 6 (Extreme Fear) Bitcoin, meanwhile, has fallen 3.64% in the last 24 hours and is trading at $43,699. This is not investment advice. Continue Reading: Is History Repeating Itself in Bitcoin? Past Cycles Under Scrutiny!",
+      "tags": "Analysis|Bitcoin|News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|BUSINESS|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "BitcoinSistemi",
+        "img": "https://resources.cryptocompare.com/news/81/default.png",
+        "lang": "EN"
+      },
+      "source": "bitcoinsistemi"
+    },
+    {
+      "id": "80777627",
+      "guid": "https://cryptocoin.news/?p=219816",
+      "published_on": 1797440937,
+      "imageurl": "https://images.cryptocompare.com/news/default/cryptocoinnews.png",
+      "title": "Strategy Admits It Sold Too Much STRC to Buy Bitcoin as Buybacks Hit $2.68B",
+      "url": "https://cryptocoin.news/news/bitcoin/strategy-admits-it-sold-too-much-strc-to-buy-bitcoin-as-buybacks-hit-2-68b-219816/",
+      "body": "Strategy spent $2.68 billion buying back STRC preferred shares from Sept. 14 through Dec. 13, 2026, after selling too many of them from February through May to fund Bitcoin purchases, its head of investor relations Chaitanya Jain said in a Dec. 11 interview. In the final week of buybacks, Strategy drew $15.7 million from its dollar reserve to pay preferred-stock dividends. Strategy is now selling common shares to fund STRC repurchases, reversing the cash flow behind a stock it issued to buy Bitcoin. STRC, also called Stretch, is a preferred share with a dividend rate that Strategy can adjust. It currently pays 12% a year, with payments made daily. Strategy intended the rate to help keep STRC trading near its $100 stated value. Jain told the Bitcoin Treasuries Podcast that the company sold roughly $5 billion to $6 billion of STRC from February through May. Jain acknowledged that Strategy sold too much as demand grew: Yes, we did over-issue STRC when the markets were a bit enthusiastic, and we are learning, we are evolving. So I think the next time round will be a lot more thoughtful. Chaitanya Jain, Strategy head of investor relations He said Strategy could have slowed sales by easing off increases to the dividend rate. It also could have kept some of the proceeds in cash for future dividends and buybacks instead of spending them immediately on Bitcoin. Strategy had expected dividend adjustments alone to support demand for STRC; it now uses repurchases when the shares trade below their stated value. STRC traded at $91.97 on Tuesday, below its $100 stated value. At that share price, its 12% dividend works out to a yield of about 13% for a buyer. Strategy has made no weekly STRC sales through its at-the-market program, which sells shares into the public market, since Sept. 21, according to its filings. Strategy’s Dec. 14 filing shows where cash went during the week ending Dec. 13: $307.2 million bought back STRC, funded by sales of Strategy common stock. $23.8 million bought 500 bitcoin. $15.7 million came from Strategy’s dollar reserve to pay preferred-stock dividends. The buybacks support STRC holders by giving the company another way to buy shares when they trade below $100. Common shareholders supply the cash through stock sales. Jain said repurchasing STRC below its stated value with proceeds from common shares sold above the value of Strategy’s assets adds value for common shareholders, too. Strategy’s board raised the authorized amount for preferred-stock repurchases from $4 billion to $5 billion on Dec. 14. The filing put the remaining authorization at $1.29 billion as of Dec. 13, alongside a $3.68 billion reserve for dividends and interest payments. The post Strategy Admits It Sold Too Much STRC to Buy Bitcoin as Buybacks Hit $2.68B appeared first on CryptoCoin.News .",
+      "tags": "Bitcoin News|bitcoin|markets|strategy",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|BUSINESS|FIAT|MARKET|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CryptoCoin.News",
+        "img": "https://images.cryptocompare.com/news/default/cryptocoinnews.png",
+        "lang": "EN"
+      },
+      "source": "cryptocoinnews"
+    },
+    {
+      "id": "80777778",
+      "guid": "https://www.cryptopolitan.com/?p=333131",
+      "published_on": 1797440450,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80777778.jpeg",
+      "title": "Kraken’s custody fix fails to clear lingering payment disruptions",
+      "url": "https://www.cryptopolitan.com/kraken-custody-fix-fails-lingering-payment/",
+      "body": "The institutional withdrawal function became unavailable from Kraken Custody on December 11, and although the situation was described as resolved on December 16, it is still affecting the exchange’s digital asset and fiat funding and payment services. There is reportedly no indication that there has been a cyber attack, company insolvency, or theft of client funds. Rather, there appears to have been an issue with Kraken’s payment processing which has taken some time to resolve. A withdrawal freeze that deposits survived On December 11 at 11.44 UTC, Blockonomi noted that Kraken described an issue and that it was investigating. While deposits were permitted, withdrawals were not. In addition, the exchange’s systems did not always display newly deposited funds accurately. As Kraken Custody is designed for institutional clients, this can cause issues as clients will then be unable to consistently verify how much of their digital asset is being held in custody by Kraken. The exchange has not specified which digital asset or blockchain network was affected and has also failed to provide either a timescale for resuming withdrawals or details of the number and value of client accounts impacted. On December 16 at 04.34 UTC, Kraken noted that it had applied a solution and was reviewing its effectiveness. However, the incident was still shown as unresolved within the exchange’s status dashboard. Furthermore, the status page continues to identify issues with both digital asset and fiat funding and payments services. Kraken’s custody model faces fresh scrutiny Kraken Custody enables institutions and eligible clients to hold digital assets in custody. Clients can even divide assets into multiple custody accounts and compare custody balances with data on the relevant blockchain. This is provided via Kraken Financial , a Wyoming-chartered firm which ensures client funds are segregated from both Kraken’s own funds and those on its retail exchange service. Unfortunately, the issue arose soon after Kraken’s parent company, Payward, received preliminary authorisation from the US Office of the Comptroller of the Currency to establish a national trust bank. This is to provide its Kraken Prime clients with access to federally regulated custody services. However, Kraken has made no connection, and no such link exists in the information provided, between this business development and the payment service issue. Delay, not a breach Whilst this is not an example of a full exchange trading suspension, it is important to recognise that exchanges do routinely suspend deposit and withdrawal functionality for non-cyber-related reasons. For instance, Kraken’s information on its support page (last reviewed on December 14) explains that specific card and wallet-based transactions can be subject to 72-hour ‘security freezes’, and that ACH cash deposits processed using Plaid are subject to a 7-day freeze. Whilst the cause of the current issue is therefore different to these standard security freezes (as it arises from an unresolved technology problem), in all other respects it is comparable. Fundamentally, a payment service delay does not constitute insolvency, cyber attack or fund theft. No source suggests otherwise. Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free .",
+      "tags": "News|Kraken",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|BUSINESS|EXCHANGE|FIAT|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80777254",
+      "guid": "https://ambcrypto.com/?p=652569",
+      "published_on": 1797440408,
+      "imageurl": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+      "title": "Hyperliquid rose 5.28% while the market barely moved – $65.58 is the real test",
+      "url": "https://ambcrypto.com/hyperliquid-rose-5-28-while-the-market-barely-moved-65-58-is-the-real-test/",
+      "body": "Hyperliquid is making gains of its own, but buyers still have a few hurdles to clear.",
+      "tags": "Analysis|HideCryptopanic|News|Social|Trading View|ambcrypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "MARKET|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "AMB Crypto",
+        "img": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "lang": "EN"
+      },
+      "source": "ambcrypto"
+    },
+    {
+      "id": "80777235",
+      "guid": "https://timestabloid.com/?p=116085",
+      "published_on": 1797440406,
+      "imageurl": "https://resources.cryptocompare.com/news/67/default.png",
+      "title": "Analyst Lays Out 500% XRP Price Fractal. You Need to See This",
+      "url": "https://timestabloid.com/analyst-lays-out-500-xrp-price-fractal-you-need-to-see-this/",
+      "body": "A long-term XRP chart is circulating, and it carries a bold $10 target. EGRAG CRYPTO (@egragcrypto) shared a new analysis built on a monthly comparison between two separate consolidation phases, calling it a 500% fractal, and the structure has caught the eye of another analyst. The Fractal Breakdown Digital Perspectives (@DigPerspectives) walked through EGRAG CRYPTO’s chart on a recent video. He described a yellow box marking the current price zone, sitting above a support line near $0.77. “Showing real, real issues with that dotted line,” he said, referring to that lower level. He then shifted focus to a line at $0.93. “If we get there, we could see the kind of support necessary to put us back in bullish confirmation,” he said. From there, Digital Perspectives connected the dots to a possible 500% move that could push XRP to $10 . He noted that XRP would need to be used at scale for the target to materialize. #XRP – THE 500% FRACTAL: $10 TARGET! Zoom out to the MONTHLY time frame. The two YELLOW BOXES reveal a striking similarity to the 2013–2016 consolidation phase. Yellow Box – The setup. $0.93 monthly close – First bullish signal. Upper range breakout – Expansion… pic.twitter.com/ZmnDpWvd7P — EGRAG CRYPTO (@egragcrypto) December 15, 2026 EGRAG CRYPTO’s Monthly Comparison EGRAG CRYPTO built his case around a side by side look at XRP’s monthly chart. He asked followers to compare two yellow boxes, one from the 2013-2016 consolidation period and one forming now. He called the resemblance a macro similarity and said the current structure is still developing. He pointed to XRP’s track record during these phases. Historically, the token has delivered close to 500% expansion coming out of select macro consolidation breakouts, according to his post. That statistic forms the backbone of his $10 projection. The Roadmap EGRAG CRYPTO listed specific conditions for the breakout to play out. A monthly close above $0.93 would serve as bullish confirmation. From there, he said XRP would need to reclaim the upper macro range, which he described as the expansion trigger . He noted that the market could still experience more sideways movement, and called compression, frustration, and exhaustion the likely conditions before an explosive expansion. He said he believes “the maximum euphoria phase could still be ahead of us.” The Pattern is Playing Out EGRAG CRYPTO closed his post with confidence in the setup. He said history “doesn’t have to repeat, but it can rhyme beautifully” when it doesn’t play by its own rules, referring to how closely the current structure tracks the historical performance . He called the current yellow box the setup for the first trigger and described the macro projection as on track. $0.93 now stands as the line both analysts are watching. A close above it opens the door to the $10 target. Disclaimer : This content is meant to inform and should not be considered financial advice. The views expressed in this article may include the author’s personal opinions and do not represent Times Tabloid’s opinion. Readers are advised to conduct thorough research before making any investment decisions. Any action taken by the reader is strictly at their own risk. Times Tabloid is not responsible for any financial losses. Follow us on X , Facebook , Telegram , and Google News The post Analyst Lays Out 500% XRP Price Fractal. You Need to See This appeared first on Times Tabloid .",
+      "tags": "Cryptocurrency|News|XRP|XRP Price|XRP Price Analysis|XRP Price Prediction",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "MARKET|TRADING|XRP|RESEARCH|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "TimesTabloid",
+        "img": "https://resources.cryptocompare.com/news/67/default.png",
+        "lang": "EN"
+      },
+      "source": "timestabloid"
+    },
+    {
+      "id": "80777165",
+      "guid": "https://news.bitcoin.com/?p=879342",
+      "published_on": 1797440281,
+      "imageurl": "https://resources.cryptocompare.com/news/14/80777165.jpeg",
+      "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/",
+      "body": "Bitcoin fell over 5% between 6 p.m. EST Tuesday and 6 p.m. EST Wednesday, dropping from a late-night high near $45,000 down to roughly $42,500–$42,700 and briefly dragging its market cap below $860 billion.",
+      "tags": "Market Updates|Bitcoin (BTC)|Bitcoin markets",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin.com",
+        "img": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+        "lang": "EN"
+      },
+      "source": "bitcoin.com"
+    },
+    {
+      "id": "80776995",
+      "guid": "https://coinpaper.com/40557/circle-sets-march-2027-deadline-to-protect-usdc-and-arc-against-quantum-threats",
+      "published_on": 1797440058,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "Circle Sets March 2027 Deadline to Protect USDC and Arc Against Quantum Threats",
+      "url": "https://coinpaper.com/40557/circle-sets-march-2027-deadline-to-protect-usdc-and-arc-against-quantum-threats",
+      "body": "Key takeaways Circle targets March 31, 2027, to strengthen critical cryptographic keys. Taurus and Swissquote complete live post-quantum transactions on Arc. USDC and EURC holders are not currently required to take action. Stablecoin issuer Circle has established March 31, 2027, as its target for strengthening critical cryptographic infrastructure against emerging quantum computing threats, joining a growing number of blockchain developers accelerating their security preparations. In a December 14 announcement , Circle outlined a security initiative covering eight products, including USDC, EURC, Arc, Circle Mint, Gateway, cirBTC, USYC and its Cross-Chain Transfer Protocol (CCTP). The announcement comes as Solana developers pursue a similar March 2027 milestone, reflecting growing urgency surrounding the migration to post-quantum cryptography. Circle Accelerates Its Post-Quantum Security Roadmap Circle's initial priority is protecting the cryptographic keys responsible for sensitive operations such as stablecoin issuance, asset custody and administrative functions. The company is developing infrastructure capable of supporting multiple signature algorithms, reducing its dependence on individual cryptographic standards. This approach could allow existing applications to adopt stronger authentication methods without undergoing extensive architectural changes. The initiative builds upon the capabilities of Arc, Circle's Layer 1 blockchain, which launched its mainnet in September 2026. Arc already supports SLH-DSA, a hash-based digital signature algorithm standardized by the National Institute of Standards and Technology in August 2024. The network also plans to introduce additional cryptographic algorithms, including ML-DSA-65. Such developments are becoming increasingly important as blockchain ecosystems explore alternatives to elliptic curve cryptography, which sufficiently powerful quantum computers could eventually compromise. Swissquote Completes Live Post-Quantum Transactions on Arc Circle's announcement was followed by a practical demonstration involving regulated financial institutions. On December 15, Swiss digital asset infrastructure provider Taurus announced that it had completed live post-quantum transactions alongside Swissquote on Arc, describing the achievement as a banking industry first. The transactions used smart accounts to authenticate operations through quantum-resistant digital signatures. This allowed the institutions to introduce an alternative authorization mechanism without fundamentally modifying the blockchain's underlying protocol. Taurus also tested similar functionality on Ethereum's Sepolia testnet, demonstrating how comparable protections could potentially be integrated into networks that lack native support for the same signature algorithm. The development illustrates how financial institutions can begin adapting existing custody infrastructure before quantum-resistant authentication becomes a broader industry requirement. What Circle's Quantum Security Plans Mean for USDC Holders One of Circle's planned initiatives is a public registry that would allow wallet owners to establish quantum-resistant evidence of account ownership before conventional authentication mechanisms become vulnerable. Such a mechanism could support future asset recovery if compromised cryptographic keys made it difficult to distinguish legitimate owners from unauthorized parties. Circle's migration also presents a considerable coordination challenge. USDC operates natively across 38 blockchain networks, each with its own technical architecture and security requirements. Other ecosystems are pursuing independent solutions, including Algorand's quantum-security roadmap and Zcash's upcoming NU8 network upgrade .",
+      "tags": "News|Crypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ALGO|BLOCKCHAIN|ETH|USDC|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    },
+    {
+      "id": "80777426",
+      "guid": "https://en.coinotag.com/apple-8-5-billion-micron-mu-memory-order",
+      "published_on": 1797439875,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80777426.jpeg",
+      "title": "Apple Commits $8.5 Billion to Micron (MU) Memory Supply",
+      "url": "https://en.coinotag.com/apple-8-5-billion-micron-mu-memory-order",
+      "body": "Apple committed $8.5 billion to buy memory from Micron's Virginia plant. Micron (MU) stock jumped nearly 7% a day before quarterly earnings.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80776595",
+      "guid": "https://invezz.com/news/2026/12/16/moving-your-eas-from-a-traditional-broker-to-a-crypto-platforms-mt5/",
+      "published_on": 1797439714,
+      "imageurl": "https://resources.cryptocompare.com/news/69/80776595.jpeg",
+      "title": "Moving your EAs from a traditional broker to a crypto platform's MT5",
+      "url": "https://invezz.com/news/2026/12/16/moving-your-eas-from-a-traditional-broker-to-a-crypto-platforms-mt5/",
+      "body": "Most Expert Advisors run on a crypto platform's MetaTrader 5 without code changes, but they rarely behave the same on day one. Before going live, check symbol names, contract sizes, leverage, swaps and commission, server time, account currency and the stop-out level. Then run the EA on the smallest lot size for at least a week. Can you run an EA on a crypto platform's MT5? Yes. MT5 is the same terminal whether it connects to a traditional broker or a crypto platform, so a compiled EA file (.ex5) loads the same way. Several crypto platforms now run MT5 for CFDs on gold, forex and indices, and some, including Bitget, let users import EAs from other MT5 brokers . What changes is the server behind the terminal: its symbols, specifications and rules. Those are what break a strategy that worked elsewhere. The migration checklist Check Why it matters Where to find it Symbol names An EA hard-coded for \"XAUUSD.m\" will not trade \"XAUUSD\" Market Watch, then Symbols Contract size and digits Changes the value of a pip and the size of every position Contract specification for each symbol Leverage and margin Lot-sizing code that assumes your old leverage will size positions wrongly Contract specification Commission and swap Changes the result of scalping and carry strategies Contract specification and the platform's fee page Server time Session filters and daily candles shift if the server sits in a different time zone Compare the Market Watch clock with UTC Account currency Profit, risk and margin maths depend on it Account details Margin call and stop-out level Decides when positions are closed for you The platform's help pages Hedging or netting account EAs that hold a buy and a sell at once need a hedging account Account type Trading hours and holidays Orders sent while the market is closed are rejected Symbol specification and holiday notices What is different on a crypto platform's MT5? Funding in USDT. Margin is usually deposited in USDT. On Bitget, CFDs settle in USD and the system converts from USDT automatically , so account values are shown in USD. A separate MT5 login. The platform creates an MT5 account and password separate from your main login. You move funds from your main balance into the CFD account before trading. Fixed leverage per product. Some platforms set leverage per instrument rather than per account. On Bitget's MT5, leverage is fixed for each product and cannot be changed by the user, reaching up to 500x on selected forex and gold contracts. EAs that read account leverage to size positions need to read the symbol's margin requirement instead. Different stop-out rules. Bitget's MT5 liquidates when the margin ratio falls below 50%. Compare this with your old broker, where the level might be 20% or 30%. Hedging. Hedging mode is supported on Bitget's MT5, with margin based on the larger of the two opposite positions. Who provides the service. As with any broker, check which company provides the CFD service and where it is licensed. Step by step: moving an EA Collect your files. Copy the EA (.ex5, or .mq5 if you have the source), any include files and your saved settings (.set). Open the MT5 account. Create it in the platform's app, note the login, password and server name, and log in from the MT5 desktop terminal. Install the EA. In MT5, open File, then Open Data Folder, and copy the files into MQL5/Experts. Restart the terminal or refresh the Navigator. Update the inputs. Change symbol names, lot sizes, magic numbers and any time-of-day filters to match the new server. Backtest on the new server's data. Run the Strategy Tester while connected to the new account, so it uses that server's price history, spreads and specifications. Forward test small. Run the EA live at the minimum lot size for at least a week, including one weekend and one swap rollover, before increasing size. Check your VPS. If you run the EA on a VPS, pick one close to the new server to keep latency low. MT5's built-in virtual hosting can do this from the terminal. Which crypto platforms support MT5 and EAs? Bitget runs MT5 for CFDs on gold, forex, commodities and indices, supports EAs, MT5 copy trading and hedging, and lets users import EAs from external MT5 brokers. Bybit offers MT5 through its TradFi product. Gate has also launched MT5 access for CFDs. Instrument lists, leverage and fees differ, so compare contract specifications for the symbols your EA trades. FAQ Do I need to rewrite my EA for a crypto platform's MT5? Usually not. Most EAs need only input changes such as symbol names and lot sizes. Code that reads account leverage, server time or a specific symbol suffix may need small edits. Can I change leverage on Bitget's MT5? No. Leverage is fixed for each product and shown in the contract specification. Can I backtest before going live? Yes. Run MT5's Strategy Tester while logged in to the new account, so it uses that server's data and specifications. Will my EA trade at weekends? Not on CFDs, which follow the underlying market's hours. Crypto perpetuals trade 24/7 but run outside MT5. The post Moving your EAs from a traditional broker to a crypto platform's MT5 appeared first on Invezz",
+      "tags": "Crypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "EXCHANGE|FIAT|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Invezz",
+        "img": "https://resources.cryptocompare.com/news/69/default.png",
+        "lang": "EN"
+      },
+      "source": "invezz"
+    },
+    {
+      "id": "80776581",
+      "guid": "https://www.cryptopolitan.com/?p=333132",
+      "published_on": 1797439504,
+      "imageurl": "https://resources.cryptocompare.com/news/43/80776581.jpeg",
+      "title": "Initia halts L1 again after MoveVM exploit drains $3.5M in USDC",
+      "url": "https://www.cryptopolitan.com/initia-halts-its-l1-again-after-movevm-exploit-drains-3-5-million-in-usdc/",
+      "body": "Initia has halted its main blockchain and several connected networks after a hacker drained about $3.5 million in USDC. The attack is the third time since October that the project has had to stop its network. Holders of the INIT token and people using Initia’s connected networks cannot move their funds until it restarts. What happened to Initia’s blockchain? In a post on X , Initia said it halted its layer-1 blockchain and several rollups connected to it at 12:56:45 UTC on Wednesday. The team said the breach was due to an attacker exploiting a flaw in its MoveVM, the software that runs the network’s Move smart contracts. The flaw let the attacker pretend to be any address on the chain, and they used this method to steal about $3.5 million in USDC. Notably, the same MoveVM component was patched only weeks ago. The team has not confirmed a final loss figure or said when the network will restart. What does Initia’s most recent hack mean for users? This is the third time Initia will be pausing its network. Cryptopolitan’s reporting covered the first halt, which took place on October 23 after an attacker used a bug in the MoveVM software to create tokens that had no real value behind them. Onchain analyst Spreek raised the alarm. Seconds after the chain froze, an address linked to the attack moved about 1,135 ETH, worth more than $2.7 million, to another wallet. After pausing its network for the nine days following the attack, Initia restarted operations on November 2 with a patch on the exploited software that an independent auditor had reviewed. The patch worked by isolating the fake balances and restoring full backing for AUSD0, USDC.n and WETH, without undoing any transactions. The second halt came after a different kind of attack on November 9 . Using a stolen Google Cloud key (Google Cloud is owned by Alphabet, NASDAQ: GOOGL) and a command injection attack, the attacker approved fake withdrawals from five rollups. About $3.27 million was taken. Validators stopped block production on November 10, which froze about $2.16 million of the stolen funds on the halted chain. Following the most recent incident, anyone holding INIT or tokens on an Initia rollup cannot move them onchain. In past incidents, Initia said the INIT token itself was never touched. The losses were in bridged assets such as USDC and TIA. INIT is currently trading at about $0.16, with a market value of about $34.5 million, roughly 89% below its May 2025 high of $1.44. If you're reading this, you’re already ahead. Stay there with our newsletter .",
+      "tags": "News|INIT|TIA|USDC",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|TECHNOLOGY|USDC|CRYPTOCURRENCY|SECURITY INCIDENTS",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "80776381",
+      "guid": "https://cryptodaily.co.uk/2026/12/gomining-enables-bitcoin-payments-for-travel-esims-across-more-than-200-destinations",
+      "published_on": 1797439190,
+      "imageurl": "https://resources.cryptocompare.com/news/75/80776381.jpeg",
+      "title": "GoMining Enables Bitcoin Payments for Travel eSIMs Across More Than 200 Destinations",
+      "url": "https://cryptodaily.co.uk/2026/12/gomining-enables-bitcoin-payments-for-travel-esims-across-more-than-200-destinations",
+      "body": "GoMining has expanded its marketplace to include international mobile data plans, allowing users to purchase travel eSIMs with Bitcoin. The new service covers more than 200 destinations and enables customers to use BTC held in their GoMining Wallet, including rewards earned through Bitcoin mining. The offering, developed in partnership with eSIM provider Nomad, comes ahead of the Christmas and New Year holiday season. It allows travelers to purchase and activate mobile data plans without transferring their Bitcoin outside the GoMining platform. Users can install their eSIM before traveling, enabling them to access mobile data upon arrival without relying on airport Wi-Fi or buying a local SIM card. \"The holidays are about being close to the people who matter, even when you're far away. We kept thinking about that moment when the plane lands and the first thing you want to do is tell someone you love that you've arrived safely. That message shouldn't have to wait for airport Wi-Fi. We hope this small thing helps our community stay in touch with family this season, wherever the holidays take them,\" said the GoMining Marketplace team. Bitcoin Payments and eSIM Installation Nomad supplies the available destinations, data packages and pricing. Each package includes details on its geographic coverage, data allowance and validity period, with prices denominated in satoshis and payments completed in Bitcoin. iPhone users can install their eSIM directly within the GoMining app with a single tap, while users of other compatible devices can complete the installation using a QR code or link. The service allows customers to keep their existing SIM card and phone number. GoMining also handles installation and connectivity inquiries through its in-app customer support chat, coordinating with Nomad when necessary. Availability and Geographic Restrictions The service is open to GoMining account holders with compatible devices in eligible countries, including those who do not own a digital Bitcoin miner. Access is determined by a customer's country of residence rather than their intended travel destination. Users cannot purchase data plans for use within their country of residence. The offering is currently unavailable to residents of the European Economic Area, Switzerland, the United Kingdom, Canada, Australia, India and certain other countries. Disclaimer: This article is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.",
+      "tags": "More News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|MARKET|MINING|REGULATION|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Crypto Daily",
+        "img": "https://resources.cryptocompare.com/news/75/default.png",
+        "lang": "EN"
+      },
+      "source": "cryptodaily"
+    },
+    {
+      "id": "80776122",
+      "guid": "https://coinpaper.com/40555/bitcoin-s-40-000-crash-odds-have-increased-eightfold-since-september",
+      "published_on": 1797439182,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "Bitcoin's $40,000 Crash Odds Have Increased Eightfold Since September",
+      "url": "https://coinpaper.com/40555/bitcoin-s-40-000-crash-odds-have-increased-eightfold-since-september",
+      "body": "Key takeaways Bitcoin's $40,000 crash odds briefly reached 68% on Kalshi Prediction markets increasingly favor further Bitcoin downside Bitcoin ETF withdrawals continue to undermine institutional demand Bitcoin (BTC) briefly fell below $43,000 on December 16 as prediction-market traders sharply increased their expectations of the cryptocurrency breaking below $40,000 before the end of 2026. The probability of such a decline briefly reached 68% on Kalshi, compared with approximately 8% in September. The increase represents an 8.5-fold deterioration in market expectations over three months. However, the odds subsequently moderated to 57% on Kalshi's Bitcoin dashboard , highlighting how rapidly expectations are changing as the cryptocurrency approaches its December lows. Bitcoin's $40,000 Crash Odds Surge as Market Sentiment Weakens Earlier this month, prediction-market traders were considerably less pessimistic about Bitcoin's near-term outlook. On December 4, Kalshi traders assigned just a 26% probability to Bitcoin breaking below $40,000 before 2027. That probability subsequently more than doubled as selling pressure intensified. The latest figures suggest that traders increasingly consider another major psychological support level vulnerable, despite the limited number of trading days remaining in 2026. Meanwhile, Kalshi's separate market tracking how low Bitcoin could fall before year-end assigns a 23% probability to a decline below $35,000. Importantly, these contracts measure whether Bitcoin crosses specified price thresholds during the relevant period, rather than whether it closes the year below those levels. Institutional Demand Remains Under Pressure The growing bearish sentiment coincides with renewed institutional withdrawals from Bitcoin investment products. US spot Bitcoin exchange-traded funds recorded $777.8 million in combined net outflows over four consecutive trading sessions, according to Farside Investors . The latest Bitcoin ETF withdrawals brought cumulative December outflows to approximately $1.34 billion, highlighting the difficulty of sustaining institutional demand during the current downturn. Broader macroeconomic conditions have also become less supportive of speculative assets. The Federal Reserve's recent interest rate increase has reinforced concerns about tighter financial conditions heading into 2027. Together, these developments could complicate Bitcoin's recovery, particularly if institutional withdrawals persist alongside weakening demand in spot markets.",
+      "tags": "News|Crypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|MARKET|TRADING|MACROECONOMICS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    },
+    {
+      "id": "69098508",
+      "guid": "https://coinpedia.org/?p=579039",
+      "published_on": 1797438975,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant",
+      "url": "https://coinpedia.org/stock-price-prediction/nvidia-nvda-stock-price-prediction/",
+      "body": "The post Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant appeared first on Coinpedia Fintech News Nvidia Corp. (NASDAQ: NVDA) remains one of the biggest beneficiaries of the AI boom, but its latest rally has faced a sharp reversal as investors reassess technology valuations and the returns on massive AI investments. Trading near $156, NVDA has fallen below its key $195–$200 support zone, putting the stock’s technical structure under pressure. The …",
+      "tags": "Stock Price Prediction|Stock Market",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|MARKET|TECHNOLOGY|TRADING",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "80776593",
+      "guid": "https://invezz.com/news/2026/12/16/whitebit-and-tangem-sign-two-year-partnership-as-demand-for-self-custody-grows/",
+      "published_on": 1797438952,
+      "imageurl": "https://resources.cryptocompare.com/news/69/80776593.jpeg",
+      "title": "WhiteBIT and Tangem sign two-year partnership as demand for self-custody grows",
+      "url": "https://invezz.com/news/2026/12/16/whitebit-and-tangem-sign-two-year-partnership-as-demand-for-self-custody-grows/",
+      "body": "WhiteBIT, a global cryptocurrency exchange and a part of W Group fintech ecosystem, has signed a two-year partnership with a Swiss-based hardware wallet provider Tangem to expand access to digital asset self-custody. As a part of the partnership, the companies will launch co-branded WhiteBIT Coin x Tangem cold wallets and work together to promote self-custody education. The partnership comes amid growing demand for self-custody. According to Mordor Intelligence, the global hardware wallet market is expected to grow from $720 million in 2026 to $2.25 billion by 2031, with individual consumers accounting for over 71% of sales in 2025. Yet awareness does not always translate into adoption. Tangem's research shows that while 66% of U.S. crypto holders consider self-custody important, only 15% use cold wallets. Adoption rises from 4% among users with basic crypto knowledge to 58% among experts. WhiteBIT and Tangem aim to help close this gap through education and more accessible self-custody solutions. For the WBT community, the partnership means a dedicated hardware wallet for secure, independent asset storage. It also strengthens the presence of WBT among Tangem’s more than one million users, who perform around 60,000 swaps per week. As the core digital asset of W Group, WBT offers benefits across the ecosystem, including trading fee discounts, rewards and cashback, and is listed on multiple international exchanges and included in S&P Dow Jones cryptocurrency indices. \"WBT has grown into a coin people use across trading, payments and rewards. As its utility expands, we want to give holders more choice in how they manage and store their assets,\" said Volodymyr Nosov, Founder of WhiteBIT and President of W Group. \"Our partnership with Tangem builds on this commitment by bringing a dedicated hardware wallet to the WBT community, developed with one of the industry’s leading self-custody providers, while raising awareness of WBT’s utility among Tangem’s users.” The WhiteBIT Coin x Tangem cold wallet The co-branded WhiteBIT Coin x Tangem wallet is designed to lower the technical barriers traditionally associated with hardware wallets, making self-custody more accessible to both experienced crypto users and newcomers. Built on the technology of Tangem, the card-shaped hardware wallet can be set up in just two minutes and allows users to manage their digital assets through an NFC-enabled smartphone without the need for cables, charging or additional equipment. Private keys are generated and protected within a certified secure chip, ensuring that neither WhiteBIT nor Tangem has access to users’ private keys or funds. Users can choose between a traditional seed phrase and a seedless setup using additional physical cards as backups. Through the Tangem app, users can buy, store, send, sell and swap WBT alongside more than 16,000 supported coins and tokens across 90+ blockchains. The wallet is resistant to water, dust and extreme temperatures, and protected against electromagnetic pulses, electrostatic discharge and X-rays. Each card comes with a 25-year warranty. Tangem has a track record in hardware wallet security, with over six million devices issued and no reported hacks since launch. Availability and launch giveaway The WhiteBIT Coin & Tangem wallet is available for purchase on a co-branded landing page at $69.90. Each buyer will receive 1 WBT directly to their Tangem wallet after purchase within 10 business days upon activation. To mark the launch of the partnership, WhiteBIT will also run a giveaway from December 16, 2026 until January 5, 2027, offering 20 co-branded WhiteBIT Coin & Tangem wallets. Verified WhiteBIT users who purchase at least 10 USDT worth of WBT during the campaign will be eligible to participate. The post WhiteBIT and Tangem sign two-year partnership as demand for self-custody grows appeared first on Invezz",
+      "tags": "Crypto business",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|EXCHANGE|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Invezz",
+        "img": "https://resources.cryptocompare.com/news/69/default.png",
+        "lang": "EN"
+      },
+      "source": "invezz"
+    },
+    {
+      "id": "80775773",
+      "guid": "https://coinpaper.com/40553/strategy-s-bitcoin-losses-could-reach-39-billion-if-btc-falls-to-30-000",
+      "published_on": 1797438906,
+      "imageurl": "https://resources.cryptocompare.com/news/93/default.png",
+      "title": "Strategy's Bitcoin Losses Could Reach $39 Billion if BTC Falls to $30,000",
+      "url": "https://coinpaper.com/40553/strategy-s-bitcoin-losses-could-reach-39-billion-if-btc-falls-to-30-000",
+      "body": "Key takeaways Strategy's Bitcoin losses exceed $26 billion as BTC trades below $45,000 A decline to $30,000 would erase another $12.6 billion in treasury value Strategy reduces its Bitcoin coverage floor to approximately $16,152 Michael Saylor's Strategy ( NASDAQ: MSTR ) could face nearly $39 billion in unrealized Bitcoin losses if the cryptocurrency extends its bear market decline to $30,000, placing further pressure on the company's capital structure and common shareholders. According to its December 14 regulatory disclosure , Strategy holds 853,500 BTC acquired for approximately $64.35 billion at an average purchase price of $75,392. With Bitcoin trading near $44,800, those holdings are worth approximately $38.24 billion, representing a loss of more than 40% relative to their original acquisition cost. Meanwhile, MSTR closed Tuesday at $56.76, nearly 90% below its November 2024 record. Strategy's Bitcoin Losses Could Exceed 60% at $30,000 A growing number of bearish market scenarios have identified $30,000 as a potential downside target for Bitcoin. Among them is economist Peter Schiff, whose latest Bitcoin price prediction anticipates a decline below that threshold. At $40,000 per Bitcoin, Strategy's cryptocurrency treasury would be worth $34.14 billion, increasing its unrealized losses to approximately $30.21 billion. A further decline to $30,000 would reduce its holdings' value to $25.61 billion, leaving the company with approximately $38.75 billion in losses, equivalent to 60.2% of its aggregate acquisition cost. With its current holdings, every $1,000 decline in Bitcoin reduces Strategy's treasury value by $853.5 million. However, these losses alone do not automatically require the company to liquidate its cryptocurrency reserves. Strategy Reduces Its Bitcoin Coverage Floor Despite declining asset values, Strategy has been actively restructuring its financial obligations. The company's financial dashboard indicates that it maintains approximately $4.53 billion in dollar-denominated assets alongside its Bitcoin holdings. After accounting for these dollar assets, Strategy's approximately $18.3 billion in combined debt and preferred stock claims imply a Bitcoin asset-coverage threshold of roughly $16,152. At $30,000, its Bitcoin and dollar assets would still cover those combined claims approximately 1.65 times, assuming its capital structure remains unchanged. Nevertheless, maintaining asset coverage is different from maintaining sufficient cash to meet ongoing financial obligations. Preferred stock dividends, debt payments and access to external financing remain important considerations. Why Strategy Is Prioritizing Preferred Stock Buybacks Strategy's recent financing decisions suggest that management is increasingly focused on strengthening its balance sheet rather than maximizing Bitcoin accumulation. During its latest reporting period, the company spent $307.2 million repurchasing STRC preferred shares, compared with just $23.8 million allocated to Bitcoin purchases . Its head of investor relations, Chaitanya Jain, also acknowledged in a December 14 podcast that Strategy had issued too much STRC during stronger market conditions earlier this year. The company's growing emphasis on preferred stock repurchases could reduce future dividend obligations, although financing those purchases through common stock issuance dilutes existing shareholders. For MSTR investors, the central question is whether Strategy can preserve sufficient financial flexibility throughout an extended cryptocurrency downturn. While its balance sheet suggests that Strategy could withstand substantially lower Bitcoin prices , a decline to $30,000 would significantly reduce the residual asset value available to common shareholders and potentially complicate future fundraising efforts.",
+      "tags": "News|Crypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|BUSINESS|MARKET|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Coinpaper",
+        "img": "https://resources.cryptocompare.com/news/93/default.png",
+        "lang": "EN"
+      },
+      "source": "coinpaper"
+    },
+    {
+      "id": "80775688",
+      "guid": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
+      "published_on": 1797438753,
+      "imageurl": "https://resources.cryptocompare.com/news/21/80775688.jpeg",
+      "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
+      "url": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
+      "body": "Key takeaways North Korea-linked crypto theft reached $7.41 billion through December 7, 2026. The $6.36 billion Binance breach represented nearly 86% of that total. Excluding each year’s biggest North Korea-linked attack, losses were nearly three times the 2025 level. US authorities reported freezing more than $2.7 billion tied to the Binance theft by November 12. Binance said on December 14 that affected assets were covered and withdrawals had fully resumed. North Korean hackers stole an estimated $7.41 billion in cryptocurrency in 2026 through December 7, according to a year end crypto theft report. That is more than four times the $1.82 billion recorded in 2025. One attack explains much of the increase: the October Binance hack alone accounted for $6.36 billion of the total. That puts nearly 86% of North Korea’s crypto theft for the year down to a single exchange breach. North Korea’s record haul tells us more about the size of the breach than how often its hackers succeeded. When one security failure can expose billions of dollars, the amount of money at risk matters as much as the number of attacks. Binance Accounts for Most of North Korea’s Crypto Theft North Korea linked groups were responsible for 83% of the nearly $9 billion stolen in crypto hacks worldwide through December 7. Take Binance out of the equation and their total drops to roughly $1.05 billion. At first glance, the remaining $1.05 billion looks better than last year’s $1.82 billion. But the Bybit hack accounted for $1.46 billion of the 2025 total, using the same report’s estimate. The FBI attributed that theft to North Korea in February 2025. Strip the biggest breach out of both years and the comparison changes. About $360 million was stolen in the other North Korea-linked attacks in 2025, compared with $1.05 billion so far in 2026. That is nearly three times as much, even with 24 days of 2026 outside the data cutoff. North Korean groups were responsible for roughly 40% of crypto theft by value this year even without Binance. That includes attacks on decentralized finance (DeFi) platforms KelpDAO and Drift. A company can hold billions of dollars worth of tokens while most of its customers see only their own account balances. If the controls protecting a shared pool of funds fail, the size of that pool can determine how severe the consequences become. Crypto Hacks Are Getting More Frequent, Too Across the crypto industry, the number of hacks rose 180% compared with 2025. The dollar value lost outside each year’s five biggest incidents was up 58%, while the typical loss (measured by the median) fell from $640,000 to $125,000. That is a worrying combination for smaller projects. More attacks are taking place, and the damage outside the biggest breaches is growing even though the median loss is getting smaller. A project does not need to hold billions of dollars in customer assets to face a meaningful security risk. The KelpDAO bridge exploit earlier this year also illustrates how a security problem can go beyond an exchange’s wallets. A DeFi user may interact with a contract that looks secure on its own, yet rely on other services that decide whether assets can move between networks. An audit of a smart contract is valuable, but it cannot answer every question about the systems around that contract. The people who approve changes, the services that confirm transactions and the controls that limit how much money can move all affect the amount at risk. The $7.4 Billion Is Not the Amount North Korea Kept The $7.41 billion measures the estimated value of the thefts. It does not measure how much the attackers ultimately managed to keep. On November 12, the US Department of Justice announced action against North Korean crypto theft . Authorities said more than $2.7 billion linked to the Binance incident had been frozen, including over $1.2 billion they had received court approval to seize or restrain. The $1.2 billion is part of the $2.7 billion, so adding the two would overstate the scale of the recovery. Dividing the $2.7 billion by the original $6.36 billion gives roughly 42%. That is a useful indication of the scale of the asset freezes, not a precise recovery rate: token prices may have changed between the theft and the freeze. Stablecoin issuers can intervene when stolen assets are identified. For example, Circle’s $1.1 billion USDC freeze restricted funds linked to the breach. But restricting transfers does not automatically transfer ownership to the victim. For exchange customers, the more immediate question is whether their own balances remain backed while the recovery process plays out. What the Binance Recovery Reveals About Exchange Security Binance said in its December 14 security update that it had covered the affected assets and fully restored withdrawals. It said that Mandiant, SlowMist and Verichains had been hired to review its security procedures, and pointed customers to its November 12 proof-of-reserves snapshot covering 198 tokens. The exchange’s claim that it made customers whole does not make the theft disappear. It means Binance says it has covered the loss with its own funds rather than passing it on to users. The money that investigators eventually recover may help offset that cost. Independent security review findings will be more informative about the risk of another breach than the reserve snapshot alone. For other platforms, matching Binance’s financial response may be unrealistic. A smaller exchange might not have the reserves to replace stolen assets while allowing customers to withdraw their money. Its ability to contain a breach matters enormously. Heading into 2027, a useful disclosure from exchanges would be how much customer money their safeguards protect from a single system failure, alongside their usual reserve figures. A healthy balance sheet can help pay for a hack. It cannot stop one from happening.",
+      "tags": "Crypto News|Security|Binance|crypto hacks|Cybersecurity|Lazarus Group|North Korea",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|EXCHANGE|BNB|CRYPTOCURRENCY|SECURITY INCIDENTS",
+      "source_info": {
+        "name": "NewsBTC",
+        "img": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "lang": "EN"
+      },
+      "source": "newsbtc"
+    },
+    {
+      "id": "80776376",
+      "guid": "https://en.coinotag.com/bitcoin-btc-30-day-spot-demand-hits-653000-btc",
+      "published_on": 1797438680,
+      "imageurl": "https://resources.cryptocompare.com/news/77/80776376.jpeg",
+      "title": "Bitcoin (BTC) 30-Day Spot Demand Hits 653,000 BTC",
+      "url": "https://en.coinotag.com/bitcoin-btc-30-day-spot-demand-hits-653000-btc",
+      "body": "Bitcoin's 30-day spot demand reads 653,000 BTC while futures demand sits at minus 296,000 BTC, with the price near $42,615 and down about 5% in a day.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "80775777",
+      "guid": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
+      "published_on": 1797438562,
+      "imageurl": "https://resources.cryptocompare.com/news/13/80775777.jpeg",
+      "title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants",
+      "url": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
+      "body": "Key takeaways Robinhood applied for a US national trust bank charter; the OCC logged receipt on December 9. The proposed bank would be based in New York, with public comments due January 7, 2027. Robinhood has not received approval, and the public record does not specify its planned services. Bitstamp accounted for roughly 56% of the group’s $14.9 billion November crypto trading volume. A trust bank charter would not make customers’ Bitcoin or Ethereum eligible for FDIC deposit insurance. Robinhood has applied for a national trust bank charter in the US, opening a possible route to federally supervised crypto custody. The Office of the Comptroller of the Currency (OCC) received the application on December 9, according to its public records. The Robinhood bank charter bid comes seven years after the company withdrew its original bank charter application . The proposed Robinhood National Trust Bank would be based in New York and has requested trust powers. The public comment period runs from December 8 to January 7, 2027, according to the record. The regulator has not approved the application. Its public entry does not spell out the new bank’s business plan or confirm which digital assets it would hold. That distinction matters because Robinhood already keeps crypto for customers. The real opportunity here is to change the legal structure of that business and potentially offer custody to a wider range of clients. Robinhood Is Taking a Different Route Into Banking The company’s first attempt at becoming a bank looked quite different. Its April 2019 application sought a national bank charter alongside federal deposit insurance. It did not select a trust-focused charter on the application form. A national trust bank is generally set up to look after assets for customers and carry out related services, rather than operate like the bank where someone keeps their salary or takes out a mortgage. In crypto, this can mean safeguarding the private keys needed to access digital assets and keeping accurate records of who owns them. Robinhood already offers checking and savings accounts, but there is another company behind those products. Coastal Community Bank provides the banking services, according to Robinhood’s banking help page . A trust charter would not automatically turn Robinhood into a full-service bank or remove its need for that partner. The distinction is important. A trust bank could give Robinhood a new way to serve people and businesses that need a regulated custodian, without the company having to build a traditional deposit-taking bank. Why Crypto Custody Looks Attractive to Robinhood Robinhood’s crypto business has grown well beyond the trading app that made it famous. The company completed its acquisition of crypto exchange Bitstamp in June 2025, adding a business that already served institutional customers. In its announcement confirming the deal , Robinhood described Bitstamp as its first institutional crypto business. The latest monthly operating figures show why that matters. Robinhood reported $14.9 billion in crypto trading volume for November, down 48% from a year earlier. Bitstamp handled $8.4 billion of that volume, while the main app accounted for $6.5 billion. That means around 56% of the group’s reported crypto trading volume came through Bitstamp. The company did not break that figure down by client type in the November update, but its third quarter earnings presentation offers a clue: institutions accounted for $27.7 billion of Bitstamp’s $29.2 billion in trading volume, or about 95%, in the three months to September. Trading depends on people placing orders. Custody fees, if Robinhood decides to charge them, could bring in revenue while clients simply hold their assets. That is particularly useful in a market where trading activity can swing sharply from one month to the next. There is a catch: custody income is not guaranteed, and a new bank would come with its own operating and compliance costs. A federal charter cannot create demand on its own. Robinhood would need customers willing to pay for those services, and the publicly available record does not disclose any fee model. Still, Bitstamp already gives Robinhood access to clients whose needs can be very different from those of someone buying $100 of Bitcoin on their phone. Some institutional investors have strict rules about where their assets can be held and who can hold them. A federally supervised custodian could help Robinhood compete for that business. Coinbase and Kraken Are Already Ahead Robinhood is not the first major crypto platform to take this route. Coinbase’s national trust charter became effective on November 6, according to its OCC record . The regulator also gave preliminary conditional approval to Kraken parent Payward’s national trust bank on December 3. Its decision letter describes plans to safeguard crypto assets for clients and makes clear that the bank cannot start operating until it meets the remaining requirements. That case is a useful reminder for Robinhood. Kraken’s parent applied in May and waited nearly seven months for a conditional decision. Robinhood’s January 7 comment deadline is only one step in the process, not a date on which its charter will be granted. There has also been opposition to the way these charters are issued. In the Kraken case, banking and community groups questioned whether the activities fell within the powers of a national trust bank. The regulator concluded they did. Similar questions about the scope of Robinhood’s plans can only be answered properly once more details become public. What Would Change for Robinhood Crypto Customers? For someone who already owns Bitcoin through Robinhood, the application changes nothing today. The company currently manages the private keys for customers who keep their coins in its custodial crypto accounts . That is separate from using a self-custody wallet where the owner controls the keys. A federal bank charter would also not make Bitcoin or Ethereum balances insured deposits. The FDIC’s crypto insurance guidance makes that distinction clear. Even if a regulated trust bank holds the coins, customers still face price and security risks. The biggest unanswered question is who the new bank would serve: existing Robinhood crypto customers, institutions, or both. Moving customer assets to a new entity would raise questions about account terms, asset protection and who is responsible if something goes wrong. January 7 is the first date to watch. The more important milestone would be an OCC decision setting out exactly what Robinhood’s new bank can do and whose assets it would be allowed to hold.",
+      "tags": "Crypto News|Regulation|Bitstamp|Crypto Custody|OCC|Robinhood|US crypto regulation",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|EXCHANGE|FIAT|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoinist",
+        "img": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+        "lang": "EN"
+      },
+      "source": "bitcoinist"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797438462,
+    "time_range_start": "2026-12-16 16:27:42",
+    "time_range_end": "2026-12-16 17:27:42"
+  }
+}
