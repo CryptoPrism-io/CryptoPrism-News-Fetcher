@@ -1,0 +1,70 @@
+{
+  "timestamp": "20261217_133704",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797511024,
+    "time_range_start": "2026-12-17 12:37:04",
+    "time_range_end": "2026-12-17 13:37:04"
+  },
+  "total_articles": 19,
+  "unique_sources": 14,
+  "unique_categories": 17,
+  "unique_tags": 36,
+  "body_stats": {
+    "avg_length": 2738.89,
+    "min_length": 140,
+    "max_length": 23667
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-17 12:40:15",
+    "newest": "2026-12-17 13:33:26",
+    "time_span_minutes": 53.18
+  },
+  "top_sources": {
+    "Crypto Daily": 3,
+    "coinpedia": 2,
+    "Cointelegraph": 2,
+    "CoinOtag": 2,
+    "Crypto Potato": 1,
+    "Bitcoin.com": 1,
+    "Finbold": 1,
+    "Bloomberg (Crypto)": 1,
+    "Seeking Alpha": 1,
+    "TimesTabloid": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 17,
+    "TRADING": 11,
+    "MARKET": 10,
+    "BTC": 10,
+    "BUSINESS": 7,
+    "EXCHANGE": 5,
+    "REGULATION": 3,
+    "XRP": 2,
+    "ASIA": 2,
+    "MACROECONOMICS": 2,
+    "FIAT": 2,
+    "ETH": 1,
+    "SPONSORED": 1,
+    "NOT": 1,
+    "RESEARCH": 1
+  },
+  "top_tags": {
+    "News": 5,
+    "Crypto News": 3,
+    "XRP": 2,
+    "More News": 2,
+    "Latest News": 2,
+    "Tokenization": 2,
+    "Bitcoin": 2,
+    "Crypto Bits": 1,
+    "Ethereum (ETH) Price": 1,
+    "Featured": 1,
+    "Bitcoin markets": 1,
+    "bitcoin price forecast": 1,
+    "bitcoin prices": 1,
+    "Cryptocurrency news": 1,
+    "crypto": 1
+  }
+}
