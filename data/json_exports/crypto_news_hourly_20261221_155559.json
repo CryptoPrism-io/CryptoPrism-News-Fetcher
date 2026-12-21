@@ -1,0 +1,312 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "81201029",
+      "guid": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-resistance-92-percent/",
+      "published_on": 1797868367,
+      "imageurl": "https://resources.cryptocompare.com/news/21/81201029.jpeg",
+      "title": "Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant",
+      "url": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-resistance-92-percent/",
+      "body": "Key takeaways Coinbase reports quantum resistance for 92% of the Bitcoin it stores. All its Bitcoin cold wallets now use single use keys. The exchange aims to move the remaining 8% by January 19, 2027. Coverage across assets stands at 76%, against a February goal of 85%. Customers can leave their funds and account settings in place. Coinbase says 92% of the Bitcoin it stores is now resistant to quantum and other known cryptographic attacks. Yet the exchange says it has already switched every Bitcoin cold wallet to single use keys. So where does the last 8% come in? In a December 21 Bitcoin custody update , chief security officer Jeff Lunglhofer said the company still expects to finish moving the remaining BTC by January 19, 2027. He also said every outgoing transaction from cold storage now leads to a fresh address. That second detail tells us more about how well the Coinbase Bitcoin wallet upgrade will hold up over time. Moving a pile of coins to a new address is a one off job. The harder job is making sure the money left over after each withdrawal never goes back to an old address. Why the Last 8% Still Needs to Move A wallet can manage many addresses. Change the way it handles its next payment and the new rule can take effect immediately. The Bitcoin sitting at an older address stays right where it was until someone moves it. Take a wallet that holds 10 BTC in a single payment it received last year. Today, it needs to send 1 BTC to a customer. Under Bitcoin’s transaction rules , the wallet has to spend that entire payment in one go. The customer gets 1 BTC and the wallet gets just under 9 BTC back in change, after fees. Where that change goes matters. Send it back to the original address and most of the money ends up in the same place. Send it to a fresh address and the exchange has moved nearly nine times as much Bitcoin for itself as it paid out to the customer. Now suppose that same wallet also holds a separate 5 BTC payment from last year. It didn’t need those coins to cover the withdrawal. They can stay at the old address even though the wallet followed the new rule perfectly. That’s one way the two figures can coexist. The exchange hasn’t published a breakdown of the remaining 8%, so the example can’t tell us which balances still need to move. It would be a mistake to assume all of that money sits in online wallets or belongs to a particular group of customers. Why a Fresh Address Matters for Bitcoin For the types of addresses described in the December 10 custody plan , someone looking at the blockchain sees a digital fingerprint of a public key. Spending from the address reveals the public key itself. Reuse that address and any Bitcoin sent back to it now sits behind a key that’s already public. Using a fresh key for the change lets the exchange keep the public key out of sight while the coins sit in storage. That’s the protection behind the 92% figure. It applies to BTC held by the exchange. A separate estimate of Bitcoin’s exposure to quantum risk across the entire network answers a different question. There’s a good reason to be careful with the word “resistant.” Bitcoin still checks payments under its existing rules. The exchange controls where it sends the money left over after a withdrawal. It can’t decide on its own that every computer running Bitcoin should accept a new kind of signature. It’s also possible to give the upgrade too little credit. If the exchange waited for a network change before retiring old addresses, it could spend months sending change back to them. It can stop doing that today. What a Large Bitcoin Transfer Can Tell Traders The exchange warned that its wallet work would show up on the blockchain. Traders saw a similar burst of activity during Binance’s $15.8 billion Bitcoin migration . The problem for anyone watching exchange balances is that a brand new address starts out with very little history to help identify its owner. Go back to the 1 BTC withdrawal. If a tracker recognizes the old wallet but misses the change address, it could show 10 BTC leaving the exchange. A trader reading that alert would see roughly ten times the amount the customer actually took out. There’s a tempting shortcut here. Take the report of more than 600,000 BTC moved to new wallets across the market and look for enough transfers to account for the last 8% at Coinbase. Even a perfect list of transfers wouldn’t settle it. The same coins can turn up in several payments, and the update gives no total BTC balance to use for that calculation. The more useful check is whether the outflow still shows up after the tracker identifies the receiving wallets. If it labels the change address a day later, most of that apparent withdrawal can disappear without a single coin moving back. What Changes for Customers on January 19? The account security guidance says customers don’t need to move their Bitcoin or change any settings. Anyone who has already withdrawn BTC to a wallet they control is outside the scope of this migration. The timetable gets a little more complicated for people who hold several coins. Across assets on the platform, the reported figure is 76%, nine percentage points short of the 85% goal for February 28. The update doesn’t explain how it weights those assets, so a customer can’t use 76% to work out how much of a mixed portfolio is covered. For Bitcoin holders, the most useful January update would give two numbers side by side again. How much BTC still sits at old addresses? And how much change went back to an address the exchange had already used during the month? The first number would tell customers whether the move is finished. The second would show whether the exchange is already building up another batch of coins it will need to move.",
+      "tags": "Bitcoin News|bitcoin|coinbase|quantum computing",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|BTC|EXCHANGE|BNB|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "NewsBTC",
+        "img": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "lang": "EN"
+      },
+      "source": "newsbtc"
+    },
+    {
+      "id": "81200187",
+      "guid": "https://cryptopotato.com/?p=1456822",
+      "published_on": 1797867533,
+      "imageurl": "https://resources.cryptocompare.com/news/27/81200187.jpeg",
+      "title": "Bitcoin Price Prediction: $50K or $40K – Where Is BTC Heading Next?",
+      "url": "https://cryptopotato.com/bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next/",
+      "body": "Bitcoin is trading around $45K after the upper boundary of its short-term consolidation turned it away again. The price is now squeezed between the $50K resistance and the $40K demand zone. On the macro side, the Fed lifted rates to 4%–4.25% on December 9, and markets now await Wednesday’s US PCE report, where core inflation is forecast at roughly 3.3%. That makes the release a likely volatility trigger in thin holiday trading. Meanwhile, Bitcoin’s exchange reserves have climbed back above 3M BTC, which suggests supply is returning to trading venues. Bitcoin Price Analysis: The Daily Chart The daily chart shows a sell-off that has run since late October. BTC lost the $84K supply zone and then broke through the $63K support in early December, falling toward $41K. The 50-day moving average has since crossed below the 200-day in a bearish crossover. Both averages, near $59K and $68.8K, sit well above the current price. The rebound from the lows stalled inside the $50K zone, which used to be support and now acts as overhead supply. CryptoQuant data placed Bitcoin’s realized price near $51K earlier this month, which adds weight to this resistance. Only a decisive daily close above it would open the way toward $63K. On the downside, the $40K demand zone absorbed the early-December capitulation wick, and losing it on a daily closing basis would leave little visible support below until the $30K area. Moreover, the daily RSI is at approximately 34 and has stayed close to the 30 threshold for most of the past month. Readings staying this low point to steady bearish momentum rather than clear seller exhaustion. A recovery above 50 would be needed to show that buyers are taking back control. BTC/USDT 4-Hour Chart On the 4-hour timeframe, a symmetrical triangle has formed since the December 5 low. Its descending upper trendline runs from the $51K rebound high, and its rising lower trendline starts at the $41K bottom. A similar converging structure formed in November between approximately $56K and $62K, and it ended with the sharp breakdown in early December. Sellers rejected BTC again at the upper trendline near $47.5K over the weekend, and the price has since slipped back toward $45K. A breakout through that boundary could carry the asset into the $50K resistance. A break below the lower trendline, currently around $43.5K, would bring the $40K demand zone back into focus. Given how the previous triangle resolved, a downside break is a real risk, though the pattern has not yet confirmed either direction. With the 4-hour RSI falling from around 60 to approximately 42, short-term momentum is fading after the latest rejection. Therefore, a drop below 40 would make a test of the lower trendline more likely, and could lead to even more bearish dominance in the coming weeks. On-Chain Analysis The Exchange Reserve metric on CryptoQuant tracks the total amount of BTC held on centralized exchanges. Rising reserves are usually read as more coins becoming available to sell. Falling reserves usually point to withdrawals into self-custody and less supply on the sell side. From approximately 3.23M BTC in mid-2024, reserves fell to a low near 2.86M around May 2026 and then turned higher through the second half of the year. The sharpest move came in early December, when reserves jumped above 3.03M as the price collapsed toward $41K. The metric currently sits around 3.01M. The timing of this inflow spike matches the capitulation, which fits with holders moving coins to exchanges to sell or to post as collateral. Higher reserves alone do not confirm further selling. However, US spot Bitcoin ETFs logged roughly $7.8B of net outflows across the six weeks to early December. If reserves keep rising while BTC stays capped below $50K, the $40K support could come under renewed pressure, especially if the PCE data reinforces expectations of further rate hikes. The post Bitcoin Price Prediction: $50K or $40K – Where Is BTC Heading Next? appeared first on CryptoPotato .",
+      "tags": "BTC Analysis|BTCEUR|BTCGBP|BTCUSD|BTCUSDT|Crypto News|Bitcoin (BTC) Price",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|MARKET|TRADING|MACROECONOMICS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Crypto Potato",
+        "img": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+        "lang": "EN"
+      },
+      "source": "cryptopotato"
+    },
+    {
+      "id": "81199813",
+      "guid": "https://en.bitcoinsistemi.com/quantum-concerns-for-bitcoin-worth-300-billion/",
+      "published_on": 1797867194,
+      "imageurl": "https://resources.cryptocompare.com/news/81/81199813.jpeg",
+      "title": "Quantum Concerns for Bitcoin, Worth $300 Billion!",
+      "url": "https://en.bitcoinsistemi.com/quantum-concerns-for-bitcoin-worth-300-billion/",
+      "body": "According to data reported by Forbes, 31.6% of Bitcoin in circulation is held in addresses that pose a potential risk from future quantum attacks. As the potential impact of quantum computers on the cryptocurrency market continues to be debated, leading companies in the financial world have accelerated their efforts to protect their digital assets. According to a research report published by Forbes, one of the most important problems facing the industry will be how to protect Bitcoin, worth approximately $300 billion, in the future. 6.35 Million Bitcoin Potentially at Risk According to data from Glassnode, cited by Forbes on December 13, a total of 6.35 million BTC is held in addresses whose public keys are visible on the blockchain. These assets, representing 31.6% of the circulating Bitcoin supply, had a total value of approximately $297 billion at the time of the news. Moreover, a significant portion of the estimated $52 billion fortune belonging to Bitcoin’s mysterious creator, Satoshi Nakamoto, falls within this scope. Freezing Bitcoins is Being Discussed A group of Bitcoin developers has proposed that some of the current security methods against quantum risks be phased out over the next five years. If the proposal is implemented, Bitcoins that are not moved to more secure addresses could be effectively frozen. However, the proposal drew criticism from several companies, including Tether and Bitcoin investment company Strive. BlackRock, Strategy, and Coinbase Take Action The Bitcoin Security Consortium, founded in July by nine companies including BlackRock, Strategy, Fidelity Digital Assets, and ARK Invest, has pledged a total of $15 million in funding over three years for research into network security. Coinbase, on the other hand, aims to protect all Bitcoin held under its custody service against known quantum attack scenarios until January 19, 2027. The company plans to bring 85% of the digital assets on its platform under this protection by the end of February, and almost all of them by the end of 2027. Michael Saylor Objects to Bitcoin Freezing Strategy Chairman Michael Saylor described the developments as “Quantum Panic.” Saylor stated that he supports the development of post-quantum security solutions but does not support any private bids, network forks, or freezing of investors’ Bitcoins. On the other hand, Forbes reported that there is currently no quantum computer capable of bypassing Bitcoin’s security in this way, and many experts do not expect this technology to emerge before the 2030s. *This is not investment advice. Continue Reading: Quantum Concerns for Bitcoin, Worth $300 Billion!",
+      "tags": "Bitcoin|News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BLOCKCHAIN|BTC|EXCHANGE|RESEARCH|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "BitcoinSistemi",
+        "img": "https://resources.cryptocompare.com/news/81/default.png",
+        "lang": "EN"
+      },
+      "source": "bitcoinsistemi"
+    },
+    {
+      "id": "81199723",
+      "guid": "https://news.bitcoin.com/?p=879596",
+      "published_on": 1797867000,
+      "imageurl": "https://resources.cryptocompare.com/news/14/81199723.jpeg",
+      "title": "Tom Lee’s Bitmine Reaches Its 5% Ether Supply Goal in Just 17 Months",
+      "url": "https://news.bitcoin.com/crypto-news/tom-lee-bitmine-reaches-5-percent-ether-supply-goal-17-months/",
+      "body": "Bitmine achieves its 5% ether supply goal in 17 months, amassing 6.116 million ETH despite the cryptocurrency’s nearly 50% decline in 2026.",
+      "tags": "Crypto News|Altcoin Treasuries|ether (ETH)|Ethereum (ETH)|Tom Lee",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ETH|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoin.com",
+        "img": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+        "lang": "EN"
+      },
+      "source": "bitcoin.com"
+    },
+    {
+      "id": "81199628",
+      "guid": "https://www.cryptopolitan.com/?p=333905",
+      "published_on": 1797866441,
+      "imageurl": "https://resources.cryptocompare.com/news/43/81199628.jpeg",
+      "title": "SpaceX postpones postpones test flight for Starship rocket due to launchpad malfunctions",
+      "url": "https://www.cryptopolitan.com/spacex-scrubs-16th-starship-test-flight/",
+      "body": "SpaceX called off its 16th Starship test flight from Starbase, Texas, on Sunday, December 20. A fuel leak in ground equipment stopped the countdown about 20 minutes before launch. SpaceX plans to try again on Monday, December 21. Tuesday is the backup date. If neither attempt goes ahead, the company will wait until January 4, according to Euronews . Why did SpaceX delay Starship’s launch? Starship was all set to launch at 21:10 UTC when SpaceX reported a problem with its ground equipment on X. The company later confirmed a major leak in the rocket’s fuel loading system, and added that repairs are not expected to take long. “We had a leak on the ground side in our propellant loading system, so we are done for today,” SpaceX spokesperson Dan Huot said during a livestream. CEO Elon Musk said several other problems also contributed to the delay. “Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date,” Musk wrote on X . SpaceX will try again SpaceX had already named Monday, Tuesday and January 4 as backup dates. Huot said Starship could launch around the same time on Monday or Tuesday if repairs are finished. Reuters reported that the exact problem was unclear. SpaceX had also not confirmed whether it could fix the problem before Monday’s launch. SpaceX targets booster catch six minutes after launch SpaceX hopes to recover both parts of Starship for the first time during its 16th test flight since 2023. The Super Heavy booster will return about six minutes after launch. The spacecraft itself will release 24 different Starlink satellites before it returns about 22 hours later. The mission will also test changes to the heat shield. Both stages of the ship will return to the launchpad, with the tower’s mechanical arms poised to catch them. SpaceX said this would mark “the first time an orbital launcher has been fully recovered.” Starship is built for full reuse At 124 meters (407 feet) tall, Starship is the largest and most powerful rocket ever designed. Unlike Falcon 9, Starship is built to reuse both stages. This could help SpaceX lower costs and launch more often. SpaceX also plans to test refueling Starship in space soon. This is necessary for future missions to the Moon and Mars. Beyond space travel, SpaceX is expanding its AI business. Its chip plans could reduce Musk’s reliance on Nvidia, Cryptopolitan previously reported . Don’t just read crypto news. Understand it. Subscribe to our newsletter. It's free .",
+      "tags": "Tech|SpaceX|Starship",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "81199152",
+      "guid": "TPBU1BT96OSP00",
+      "published_on": 1797866083,
+      "imageurl": "https://resources.cryptocompare.com/news/103/default.png",
+      "title": "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/idled-nomura-crypto-team-plays-padel-as-bank-puts-trades-on-hold",
+      "body": "Employees at Nomura Holdings Inc.’s cryptocurrency unit in Dubai, faced with a near-total shutdown of trading since losses last year and an ongoing rout of digital assets, have found a way to pass the time: playing padel.",
+      "tags": "",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "FIAT|TRADING|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bloomberg (Crypto)",
+        "img": "https://resources.cryptocompare.com/news/103/default.png",
+        "lang": "EN"
+      },
+      "source": "bloomberg_crypto_"
+    },
+    {
+      "id": "81198322",
+      "guid": "https://cryptopotato.com/?p=1456812",
+      "published_on": 1797865557,
+      "imageurl": "https://resources.cryptocompare.com/news/27/81198322.jpeg",
+      "title": "BitMine Reaches 5% of Ethereum Supply With Smallest Weekly Buy of 2026",
+      "url": "https://cryptopotato.com/bitmine-reaches-5-of-ethereum-supply-with-smallest-weekly-buy-of-2026/",
+      "body": "BitMine Immersion Technologies (BMNR) said on Monday it now owns 5% of the Ethereum (ETH) supply, after buying 6,548 tokens in the week to December 20. The purchase took the treasury to 6,115,953 ETH, according to the company’s release. It marked its ether at $1,518, using Coinbase prices. At that price, its crypto, cash and early-stage stakes were worth $9.8 billion, up from $9.5 billion a week earlier. Executive Chairman Thomas “Tom” Lee said BitMine has bought ether in 76 consecutive weeks since its treasury strategy began on June 30, 2025. Moreover, the company has staked 5,227,037 ETH, a count unchanged in every update since October 25. Weekly Purchases Shrank Since September The latest weekly buy was the smallest BitMine has reported in 2026, according to its SEC filings. Weekly buys ran larger in September, when the company bought 27,562 ETH in the week to September 20. Each weekly purchase since the week to November 1 has been under 10,000 ETH. Lee put a size on the remaining gap in an October 7 video message. BitMine filed the message’s transcript with the SEC. “So we need to get about 100,000 more ETH, and that’s about it,” Lee said. BitMine held 6,016,414 ETH at the time, according to its October 5 update. That update marked ether at $2,726. Release Changes the 5% Initiative BitMine’s forward-looking statements now cite the company’s ability to maintain or increase its share of supply. Last week’s release described the initiative as a goal of acquiring 5% of the total. Moving on, BitMine’s weekly updates used a supply figure of 120.7 million ETH through August 30, a figure that rose to 122.0 million in early September. Coin Metrics data put the supply at 121.35 million on January 4. The same forward-looking section now names preferred stock repurchases. BitMine bought back 10,276 shares of its 9.50% Series A Perpetual Preferred Stock (BMNP) last week for $971,217. It was the first preferred buyback in BitMine’s weekly updates, and that repurchase followed a $121 million common stock buyback a week earlier. BitMine’s cash and marketable securities fell to $211 million over the week, from $223 million The post BitMine Reaches 5% of Ethereum Supply With Smallest Weekly Buy of 2026 appeared first on CryptoPotato .",
+      "tags": "Crypto News|Locals|social|SocialFB|Top News|BitMine|Ethereum",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|ETH|REGULATION|DIGITAL ASSET TREASURY|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Crypto Potato",
+        "img": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+        "lang": "EN"
+      },
+      "source": "cryptopotato"
+    },
+    {
+      "id": "81198228",
+      "guid": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
+      "published_on": 1797865536,
+      "imageurl": "https://resources.cryptocompare.com/news/13/81198228.jpeg",
+      "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
+      "url": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
+      "body": "Key takeaways Bitcoin fell below 45,000 USDT on Binance on December 21. Combined 30-day demand growth cleared 500,000 BTC. Spot demand growth was positive while perpetual futures demand growth remained negative. The share of top Binance trader accounts holding net longs rose to 72.97%. The long share by position size fell to 66.19%. Bitcoin wiped out Saturday’s entire rally by Monday, slipping below 45,000 USDT on Binance. By then, nearly three in four of the exchange’s top trader accounts in Bitcoin futures were long. A measure of Bitcoin demand has reached its highest level since 2021. A rebound now depends on big futures traders turning bullish. The jump in Bitcoin spot demand has been strong enough to pull the overall figure well above zero, even with futures still dragging it down. Between Sunday and Monday, the share of Binance’s top trader accounts betting on a rise went up. The long side’s share of their combined positions went down. For anyone watching the whales, the size of the bets carries more weight than a head count. On that score, the case for a rebound got a little weaker overnight. Where Saturday’s gains went Bitcoin started Saturday at 45,741.62 USDT on Binance and finished the day at 47,076.66. By Sunday’s close, it was back to 46,442.97. In other words, Bitcoin had given back 47% of Saturday’s gain before the new week began. On Monday, BTC traded below 45,000 USDT. That wiped out the rest of Saturday’s advance and took the price below where it had started the weekend, according to Binance’s daily Bitcoin prices . The drop is particularly striking next to the demand chart. At the far right, the gray bars showing growth in spot demand shoot up. The blue bars for perpetual futures, contracts that let traders bet on Bitcoin without an expiry date, still point down. Add the two together and the pink line clears 500,000 BTC. The pink line tracks 30 days of demand growth. It can’t tell us how many coins buyers picked up over the weekend. In fact, a rolling total can rise on a day when demand falls. Say a day with a drop of 30,000 BTC in demand falls out of the calculation. The new day brings a drop of 10,000 BTC. The monthly figure improves by 20,000 BTC, even though the latest day still took demand away. That’s an example of how the math works. The chart doesn’t give us those daily numbers for Sunday. In earlier rallies, futures traders usually led and spot buyers followed. This time buyers in the spot market have gone first. To find out whether big traders are following, we can check how they positioned themselves on Binance. How Binance counts a bullish bet Binance publishes two daily readings for its top traders in Bitcoin futures. Both cover the BTC/USDT contract. Both use a field called “longAccount.” If you’re trying to work out where the biggest bets are, it pays to check which file you’ve opened. The top trader account ratio gives each account one vote. A trader who is net long expects to benefit on that contract if Bitcoin rises. Whether the position is worth one Bitcoin or a hundred, the account gets counted once. At midnight UTC on December 20, 68.60% of those accounts were net long. At the same time on December 21, the figure was 72.97%. That’s a gain of 4.37 percentage points in a day. The last two entries below show those readings in decimal form. Put that in the terms traders often see on a dashboard and the move looks even bigger. The number of long accounts for every short account jumped from 2.18 to 2.70. It’s the same change expressed a different way. A second bullish signal would have to come from somewhere else. The gap widened in just 24 hours Now give the larger trades more weight. In the Binance breakdown by position size , the long side fell from 67.30% to 66.19%. Longs still outweighed shorts by almost two to one, but their lead shrank. On Sunday, the gap between the two long shares was just 1.30 percentage points. By Monday it had widened to 6.78 points. Anyone checking only the account tally would have missed the drop in the second figure altogether. Consider a trader who cuts a 100 BTC long down to 10 BTC. The account still gets its full vote in the first tally. In the second, 90 BTC of long exposure has disappeared. Several smaller traders could open fresh longs in the meantime and still come nowhere near filling that hole. Did a whale actually do that on Sunday? Binance doesn’t name the traders or show how much each one held at both timestamps. The long share could also fall if shorts grew faster than longs. Even the total value of long positions could have gone up. One reason to be careful with those numbers is the recent Bitcoin liquidation wave . Traders can lose positions because an exchange closes them when their collateral runs low. Others may close a short after a profitable week. Either way, the mix of open contracts changes even if nobody buys a single Bitcoin on the spot market. What would make a rebound convincing? There’s a good case for taking the improvement in futures demand seriously. Selling pressure can ease long before a 30-day reading turns positive. If spot buyers keep taking coins off sellers’ hands, even a small retreat by sellers could give the price room to rise. But the evidence for a whale led recovery is thin. The earlier slowdown in Bitcoin futures trading on Binance measured activity. Monday’s numbers tell us how traders split their positions. Neither tells us that large traders across exchanges have decided to stand in the way of a rally. Saturday’s close near 47,077 USDT offers a useful test. If Bitcoin closes a day above that mark while the blue bars are still below zero, buyers will have taken back the entire slide without waiting for futures demand to turn positive. To make the case that big traders helped drive that recovery, look for the long share of positions to climb back above Sunday’s 67.30% and stay there across several readings. Another jump in the number of bullish accounts alone would leave us right where we started.",
+      "tags": "Bitcoin News|binance|bitcoin|Bitcoin futures",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|EXCHANGE|TRADING|BNB|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Bitcoinist",
+        "img": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+        "lang": "EN"
+      },
+      "source": "bitcoinist"
+    },
+    {
+      "id": "81198330",
+      "guid": "https://www.cryptopolitan.com/?p=333912",
+      "published_on": 1797865504,
+      "imageurl": "https://resources.cryptocompare.com/news/43/81198330.jpeg",
+      "title": "INTERPOL's $142M scam haul was mostly bank money, not crypto",
+      "url": "https://www.cryptopolitan.com/banks-not-crypto-interpol-scam-crackdown/",
+      "body": "INTERPOL says a five-month global operation against online fraud located about $142 million in illicit assets. Police in 48 jurisdictions blocked about 163,000 bank accounts and identified 5,760 suspects. What is Operation HAECHI VII? INTERPOL’s Operation HAECHI VII is a global push, paid for by South Korea, to stop internet fraud. Earlier rounds of the operation were also paid for by the country. Operation HAECHI VII lasted five months, from July to November 2026. During those months, police went after seven kinds of scams and related crimes, including; Romance scams Voice phishing Online sextortion Investment fraud Business email compromise E-commerce fraud Money laundering tied to illegal online gambling INTERPOL said on Monday, December 21, that the operation tracked about $142 million in illicit assets. Of that, $132 million was in regular government-backed money and $8 million was in crypto. The last $2 million was in physical assets such as property and vehicles. According to INTERPOL’s early report, police blocked roughly 163,000 bank accounts but froze only 50 crypto wallets. The previous round, HAECHI VI, ran from April to August 2025 across 40 countries and territories. INTERPOL said it recovered $342 million in government-backed money and $97 million in physical and virtual assets. That round blocked more than 68,000 bank accounts and froze close to 400 crypto wallets. About $16 million in suspected criminal profits was recovered from those wallets. How did South Korea’s HEACHI operation help victims in Cambodia, Palau and Nigeria? In Cambodia, police recovered nearly $13 million that was stolen from a company based in Singapore. The thieves used business email compromise, where criminals pretend to be a trusted contact by email and trick a company into sending money to the wrong account. The company sent the money to a Cambodian bank account that the fraudsters allegedly controlled. Once the company reported the theft to Singapore police, its INTERPOL office launched I-GRIP, a tool built to freeze stolen payments fast. Cambodian authorities then handed over transaction records that enabled investigators to follow the money and successfully send it back. INTERPOL said this was among the most valuable I-GRIP cases in the region. In Palau, authorities froze about $1.6 million in stablecoins over suspected scam center activity. INTERPOL helped trace the crypto and study the transactions. Palau has dealt with scam centers in hotels before. OCCRP reported in December 2025 that one center raided in Koror earned at least $200,000 a month and sent its money abroad in crypto. In July, Cryptopolitan reported that Palau deported 22 people accused of running scam centers from hotels during INTERPOL’s First Light 2026 operation. Cambodia began a crackdown on scam compounds in July 2025 and by November it was reported that the industry has since moved to other countries, including Myanmar, Vietnam, Timor-Leste, Pakistan and Nigeria. Are crypto scams common in Nigeria? In Nigeria, police arrested three people over a romance scam. A South Korean victim was tricked into putting more than $10,000 in crypto into a fake investment. Investigators also seized five website domains hosted abroad that were linked to the scam. A second Nigerian case targeted people who held crypto tokens that had lost value. The fraudsters sent victims to fake escrow sites, which are meant to hold money until both sides of a deal keep their promises. They also showed forged payment confirmations. After victims handed over their crypto, the criminals asked for extra fees or personal details before any payment would come. INTERPOL’s office in Abuja shared how the trick works with member countries through a Purple Notice, which is an alert about criminal methods. INTERPOL also issued Silver Notices, which help identify and trace criminal assets, in high-value fraud and money laundering cases involving hundreds of victims. Kim Dong Kwon, head of South Korea’s INTERPOL office in Seoul, said scam networks are becoming more advanced, so countries must work together . If you're reading this, you’re already ahead. Stay there with our newsletter .",
+      "tags": "News|BTC|Interpol|USDT",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ASIA|BTC|BUSINESS|FIAT|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Cryptopolitan",
+        "img": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+        "lang": "EN"
+      },
+      "source": "cryptopolitan"
+    },
+    {
+      "id": "81200101",
+      "guid": "https://coinpedia.org/?p=596363",
+      "published_on": 1797865484,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "Bitget Secure EU MiCA License, While Binance Faces EU Deadline",
+      "url": "https://coinpedia.org/news/bitget-secure-eu-mica-license-while-binance-faces-eu-deadline/",
+      "body": "The post Bitget Secure EU MiCA License, While Binance Faces EU Deadline appeared first on Coinpedia Fintech News Bitget, one of the largest crypto exchanges, has recently secured approval under the European Union’s Markets in Crypto-Assets (MiCA) framework. The approval comes as Binance has just 10 days remaining to address its regulatory position in four European markets, adding pressure to an increasingly competitive licensing race. Bitget Gets the Green Light for Five Crypto …",
+      "tags": "News|Crypto news",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "EXCHANGE|MARKET|BNB|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    },
+    {
+      "id": "81198716",
+      "guid": "https://en.coinotag.com/rootdata-532-crypto-projects-shut-down-2026",
+      "published_on": 1797865404,
+      "imageurl": "https://resources.cryptocompare.com/news/77/81198716.jpeg",
+      "title": "RootData Counts 532 Crypto Projects Shut Down in 2026",
+      "url": "https://en.coinotag.com/rootdata-532-crypto-projects-shut-down-2026",
+      "body": "RootData's tracker counts 532 crypto projects shut down or offline in 2026. Zoomex's marketing director shares four checks to run before depositing on an exchange.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "EXCHANGE|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    },
+    {
+      "id": "81197772",
+      "guid": "https://timestabloid.com/?p=116312",
+      "published_on": 1797865234,
+      "imageurl": "https://resources.cryptocompare.com/news/67/default.png",
+      "title": "XRP’s 720-day Price Ratio Just Hit Historic Lows. Here’s What Is Coming",
+      "url": "https://timestabloid.com/xrps-720-day-price-ratio-just-hit-historic-lows-heres-what-is-coming/",
+      "body": "Crypto analyst XRP Update (@XrpUdate) has highlighted a significant development in XRP’s long-term valuation. According to a chart from Alphractal and Cryptollica, XRP’s 720-day price ratio has returned to a zone previously associated with major market bottoms in 2020 and 2022-2023. The latest reading places XRP among its deepest historical discounts relative to its 720-day moving average. Previous visits to this zone preceded substantial price expansions, raising the possibility of another major breakout . $XRP 's 720-day Price Ratio just hit historic lows. ➜ Trading at one of its deepest discounts to the 720-day MA ever. ➜ Same extreme zone as the 2020 & 2022–2023 bottoms. ➜ Every prior visit preceded a massive expansion. History repeating? Alphractal / @Cryptollica pic.twitter.com/BsHm6cR2da — XRP Update (@XrpUdate) December 19, 2026 XRP Returns to a Historic Valuation Zone The chart compares XRP’s price history with several dynamic moving averages and their corresponding price ratios. The 720-day moving average receives particular attention because it provides a long-term reference for evaluating XRP’s current valuation. The pink ratio line has declined into the highlighted green zone. This indicates that XRP trades at a significant discount relative to its 720-day moving average. This unusually large gap is notable because of the assets historical behavior. The chart identifies December 2026 as another return to this historical low zone. This places the current market position alongside two previous periods when XRP experienced similar valuation conditions. Previous Visits Preceded Major Price Expansions The historical comparisons provide the strongest part of XRP Update’s analysis. The first highlighted period occurred around 2020. XRP’s 720-day price ratio entered the same low zone before the asset experienced a substantial recovery. The chart also identifies the 2022-2023 period, when XRP returned to comparable levels during the prolonged market downturn. Both periods preceded major expansions in XRP’s price ratio and market valuation. These similarities give the current reading additional significance. XRP has once again reached a valuation level that appeared during two previous market bottoms. If the historical pattern repeats , the current discount could precede another extended recovery. Another Major Expansion Ahead for XRP? The December 2026 reading places XRP in a historically interesting position. Its 720-day price ratio has returned to levels associated with the 2020 and 2022-2023 market bottoms. The previous cycles show how significantly market conditions changed after XRP entered the highlighted zone. The next development to watch is whether the ratio begins recovering from its current low. A sustained move upward could provide an early indication that XRP is entering another expansion phase . If the previous pattern repeats, XRP could experience substantial appreciation over the longer term. The historical similarities offer an encouraging signal for investors watching XRP’s next major market cycle. Disclaimer : This content is meant to inform and should not be considered financial advice. The views expressed in this article may include the author’s personal opinions and do not represent Times Tabloid’s opinion. Readers are advised to conduct thorough research before making any investment decisions. Any action taken by the reader is strictly at their own risk. Times Tabloid is not responsible for any financial losses. Follow us on X , Facebook , Telegram , and Google News The post XRP’s 720-day Price Ratio Just Hit Historic Lows. Here’s What Is Coming appeared first on Times Tabloid .",
+      "tags": "Cryptocurrency|News|XRP|XRP Price|XRP Price Analysis",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|MARKET|TRADING|XRP|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "TimesTabloid",
+        "img": "https://resources.cryptocompare.com/news/67/default.png",
+        "lang": "EN"
+      },
+      "source": "timestabloid"
+    },
+    {
+      "id": "81197785",
+      "guid": "https://ambcrypto.com/?p=652969",
+      "published_on": 1797865219,
+      "imageurl": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+      "title": "Injective submits 22-page SEC proposal to expand tokenized stock trading",
+      "url": "https://ambcrypto.com/injective-submits-22-page-sec-proposal-to-expand-tokenized-stock-trading/",
+      "body": "Injective wants the SEC to expand its tokenized securities framework beyond AMMs.",
+      "tags": "News|Social|Trading View|ambcrypto",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|REGULATION|TRADING",
+      "source_info": {
+        "name": "AMB Crypto",
+        "img": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "lang": "EN"
+      },
+      "source": "ambcrypto"
+    },
+    {
+      "id": "81197587",
+      "guid": "https://seekingalpha.com/news/4685156-sol-strategies-terminates-at-the-market-equity-program?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=news",
+      "published_on": 1797865054,
+      "imageurl": "https://resources.cryptocompare.com/news/50/81197587.jpeg",
+      "title": "SOL Strategies terminates at-the-market equity program",
+      "url": "https://seekingalpha.com/news/4685156-sol-strategies-terminates-at-the-market-equity-program?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=news",
+      "body": "More on SOL Strategies SOL Strategies reports preliminary Q4 results SOL Strategies reports CAD $4M preliminary Q4 revenue, led by Houdini Seeking Alpha’s Quant Rating on SOL Strategies Historical earnings data for SOL Strategies Financial information for SOL Strategies",
+      "tags": "STKE",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BUSINESS|SOL|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "Seeking Alpha",
+        "img": "https://images.cryptocompare.com/news/default/seekingalpha.png",
+        "lang": "EN"
+      },
+      "source": "seekingalpha"
+    },
+    {
+      "id": "81198040",
+      "guid": "https://coinpedia.org/?p=596356",
+      "published_on": 1797864965,
+      "imageurl": "https://images.cryptocompare.com/news/default/coinpedia.png",
+      "title": "TAC Bridge Exploit: $4.97 Million Loss Triggers 10% White-Hat Bounty Offer",
+      "url": "https://coinpedia.org/news/tac-bridge-exploit-4-97-million-loss-triggers-10-white-hat-bounty-offer/",
+      "body": "The post TAC Bridge Exploit: $4.97 Million Loss Triggers 10% White-Hat Bounty Offer appeared first on Coinpedia Fintech News TAC’s latest suspected bridge exploit has taken another turn. After approximately $4.97 million in digital assets reportedly disappeared, the project has offered the suspected attacker a 10% white-hat bounty to return the stolen funds. The deadline? December 23, 2026. The incident reportedly involved 4.3 billion TAC tokens, 439,000 USDT and other assets. Now, the recovery …",
+      "tags": "News|Altcoins|Crypto news|Crypto Scam|Hack",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "ALTCOIN|USDT|CRYPTOCURRENCY|SECURITY INCIDENTS",
+      "source_info": {
+        "name": "coinpedia",
+        "img": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "lang": "EN"
+      },
+      "source": "coinpedia"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1797864959,
+    "time_range_start": "2026-12-21 14:55:59",
+    "time_range_end": "2026-12-21 15:55:59"
+  }
+}
