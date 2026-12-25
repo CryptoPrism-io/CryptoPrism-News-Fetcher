@@ -58,6 +58,10 @@ MAX_CANDLE_AGE_DAYS = 2
 MAX_FGI_AGE_DAYS = 2
 
 
+class MissingRegime(RuntimeError):
+    """A past day has no recorded regime to gate its signals by."""
+
+
 class StaleMarketData(RuntimeError):
     """The newest candle is too old to publish a regime for today."""
 
@@ -255,6 +259,30 @@ def warn_if_fgi_stale(fgi_df: pd.DataFrame, today: date) -> None:
     newest = dates.max() if len(dates) > 0 else None
     if newest is None or (today - newest).days > MAX_FGI_AGE_DAYS:
         log.warning(f"Fear & Greed is stale: newest row is {newest}, today is {today}")
+
+
+def get_regime_for(conn, target_date: str) -> tuple[str, float]:
+    """(state, confidence) for signals dated target_date.
+
+    Yesterday or later uses the current regime, as the scheduled jobs do. An older day uses the
+    regime recorded for it: gating a backfilled day by today's market would falsify its scores.
+    """
+    day = date.fromisoformat(target_date)
+    if day >= datetime.now(timezone.utc).date() - timedelta(days=1):
+        decision = get_current_regime(conn)
+        return decision.regime_state, decision.confidence
+    with conn.cursor() as cur:
+        cur.execute(
+            """
+            SELECT regime_state, confidence FROM "ML_REGIME"
+            WHERE (timestamp AT TIME ZONE 'UTC')::date = %s
+            """,
+            (day,),
+        )
+        row = cur.fetchone()
+    if row is None:
+        raise MissingRegime(f"ML_REGIME has no row for {day}. Run the Regime Writer first.")
+    return row[0], float(row[1])
 
 
 def get_current_regime(conn=None) -> RegimeDecision:
