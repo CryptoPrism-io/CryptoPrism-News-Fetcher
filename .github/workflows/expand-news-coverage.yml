@@ -33,7 +33,7 @@ jobs:
         run: python -m etl.transform.remap_coins
 
       - name: Step 2 — Regenerate FE_NEWS_SIGNALS
-        run: python -m ml.features.news_signals
+        run: python -m ml.features.news_signals --all
 
       - name: Step 3 — Regenerate FE_NEWS_EVENTS
         run: python -m ml.features.news_events --backfill

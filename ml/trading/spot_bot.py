@@ -116,7 +116,7 @@ def get_long_signals(conn, n: int = LONG_N) -> list[dict]:
     cur.execute('''
         SELECT slug, signal_score, direction, regime_state, ensemble_confidence
         FROM "ML_SIGNALS_V2"
-        WHERE DATE(timestamp) = (SELECT MAX(DATE(timestamp)) FROM "ML_SIGNALS_V2")
+        WHERE timestamp >= (SELECT DATE(MAX(timestamp)) FROM "ML_SIGNALS_V2")
           AND signal_score > %s
           AND slug = ANY(%s)
         ORDER BY signal_score DESC
@@ -132,7 +132,7 @@ def get_short_signals(conn, n: int = SHORT_N) -> list[dict]:
     cur.execute('''
         SELECT slug, signal_score, direction, regime_state, ensemble_confidence
         FROM "ML_SIGNALS_V2"
-        WHERE DATE(timestamp) = (SELECT MAX(DATE(timestamp)) FROM "ML_SIGNALS_V2")
+        WHERE timestamp >= (SELECT DATE(MAX(timestamp)) FROM "ML_SIGNALS_V2")
           AND signal_score < %s
           AND slug = ANY(%s)
         ORDER BY signal_score ASC

@@ -112,11 +112,11 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
         query = f"""
             SELECT {col_sql}
             FROM "mv_ml_inference_matrix"
-            WHERE DATE(timestamp) = %s
+            WHERE timestamp >= %(day)s::date AND timestamp < %(day)s::date + 1
             ORDER BY slug
         """
         with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
-            cur.execute(query, (target_date,))
+            cur.execute(query, {"day": target_date})
             return cur.fetchall()
 
     # --- Dual-DB approach: price features from cp_backtest ---
@@ -189,8 +189,8 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
         cols_sql = ", ".join(news_cols)
         df_news = pd.read_sql(
             f'SELECT slug, {cols_sql} FROM "FE_NEWS_SIGNALS" '
-            f'WHERE DATE("timestamp") = %s',
-            conn, params=(target_date,),
+            f'WHERE "timestamp" >= %(day)s::date AND "timestamp" < %(day)s::date + 1',
+            conn, params={"day": target_date},
         )
         if not df_news.empty:
             df = df.merge(df_news, on="slug", how="left")

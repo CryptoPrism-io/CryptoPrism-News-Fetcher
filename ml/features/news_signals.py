@@ -13,6 +13,7 @@ Usage:
 import argparse
 import logging
 import os
+import statistics
 from datetime import date, datetime, timedelta, timezone
 
 import psycopg2
@@ -41,25 +42,43 @@ ZSCORE_WINDOW_DAYS = 30
 
 
 
-def fetch_days_to_process(conn, from_date: str | None, to_date: str | None = None) -> list[date]:
+def fetch_days_to_process(
+    conn, from_date: str | None, to_date: str | None = None, rebuild_all: bool = False
+) -> list[date]:
     """
-    Return list of dates that have scored articles in FE_NEWS_SENTIMENT
-    but are not yet in FE_NEWS_SIGNALS (or are newer than from_date).
+    Days with scored articles, oldest first: those in the range given, every day with
+    rebuild_all, else only the days that can have changed since the last run.
+
+    An article changes its own day and the ZSCORE_WINDOW_DAYS after it, whose baselines count it.
     """
-    filters = []
-    if from_date:
-        filters.append(f"published_on >= '{from_date}'")
-    if to_date:
-        filters.append(f"published_on <= '{to_date}'")
-    where = ("WHERE " + " AND ".join(filters)) if filters else ""
-    query = f"""
-        SELECT DISTINCT DATE(published_on) AS day
-        FROM "FE_NEWS_SENTIMENT"
-        {where}
-        ORDER BY day ASC
-    """
+    if from_date or to_date or rebuild_all:
+        query = """
+            SELECT DISTINCT DATE(published_on) AS day
+            FROM "FE_NEWS_SENTIMENT"
+            WHERE (%(from)s::date IS NULL OR published_on >= %(from)s::date)
+              AND (%(to)s::date IS NULL OR published_on < %(to)s::date + 1)
+            ORDER BY day ASC
+        """
+        params = {"from": from_date, "to": to_date}
+    else:
+        query = """
+            WITH last_run AS (
+                SELECT LEAST(now() - interval '3 days', max(created_at) - interval '1 day') AS since
+                FROM "FE_NEWS_SIGNALS" HAVING max(created_at) IS NOT NULL
+            ),
+            changed AS (
+                SELECT DISTINCT DATE(published_on) AS day FROM "FE_NEWS_SENTIMENT"
+                WHERE processed_at >= COALESCE((SELECT since FROM last_run), '-infinity')
+            )
+            SELECT DISTINCT DATE(s.published_on) AS day
+            FROM "FE_NEWS_SENTIMENT" s
+            WHERE EXISTS (SELECT 1 FROM changed c
+                          WHERE DATE(s.published_on) BETWEEN c.day AND c.day + %(window)s)
+            ORDER BY day ASC
+        """
+        params = {"window": ZSCORE_WINDOW_DAYS}
     with conn.cursor() as cur:
-        cur.execute(query)
+        cur.execute(query, params)
         return [row[0] for row in cur.fetchall()]
 
 
@@ -119,36 +138,34 @@ def fetch_rolling_sentiment(conn, target_date: date, days: int) -> dict[str, lis
     return coin_scores
 
 
-def fetch_volume_baseline(conn, target_date: date, slug: str) -> tuple[float, float]:
-    """
-    Return (mean, std) of daily article counts for slug over past ZSCORE_WINDOW_DAYS.
-    Used to compute z-score. READ-ONLY.
-    """
-    window_start = target_date - timedelta(days=ZSCORE_WINDOW_DAYS)
+NO_BASELINE = (0.0, 1.0)
 
+
+def fetch_volume_baselines(conn, target_date: date) -> dict[str, tuple[float, float]]:
+    """
+    Return {slug: (mean, std)} of daily article counts over the past ZSCORE_WINDOW_DAYS.
+    One query for every coin; a coin with no articles is absent (see NO_BASELINE). READ-ONLY.
+    """
+    end = datetime.combine(target_date, datetime.min.time()).replace(tzinfo=timezone.utc)
     query = """
-        SELECT DATE(published_on) AS day, COUNT(*) AS cnt
-        FROM "FE_NEWS_SENTIMENT"
-        WHERE published_on >= %(start)s
-          AND published_on <  %(end)s
-          AND %(slug)s = ANY(coins_mentioned)
-        GROUP BY day
+        SELECT coin.slug, array_agg(coin.cnt) AS counts
+        FROM (
+            SELECT mentioned.slug, DATE(s.published_on) AS day, COUNT(*) AS cnt
+            FROM "FE_NEWS_SENTIMENT" s
+            CROSS JOIN LATERAL (SELECT DISTINCT unnest(s.coins_mentioned) AS slug) mentioned
+            WHERE s.published_on >= %(start)s AND s.published_on < %(end)s
+            GROUP BY 1, 2
+        ) coin
+        GROUP BY coin.slug
     """
-    with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
-        cur.execute(query, {
-            "start": datetime.combine(window_start, datetime.min.time()).replace(tzinfo=timezone.utc),
-            "end":   datetime.combine(target_date, datetime.min.time()).replace(tzinfo=timezone.utc),
-            "slug":  slug,
-        })
-        counts = [row["cnt"] for row in cur.fetchall()]
+    with conn.cursor() as cur:
+        cur.execute(query, {"start": end - timedelta(days=ZSCORE_WINDOW_DAYS), "end": end})
+        return {slug: volume_baseline(counts) for slug, counts in cur.fetchall()}
 
-    if not counts:
-        return 0.0, 1.0
 
-    import statistics
-    mean = statistics.mean(counts)
+def volume_baseline(counts: list[int]) -> tuple[float, float]:
     std = statistics.stdev(counts) if len(counts) > 1 else 1.0
-    return mean, max(std, 0.01)  # avoid div-by-zero
+    return statistics.mean(counts), max(std, 0.01)  # avoid div-by-zero
 
 
 def weighted_avg(scores_with_tiers: list[tuple[float, int]]) -> float:
@@ -173,6 +190,7 @@ def build_signals_for_day(conn, target_date: date) -> list[dict]:
     # Fetch 3d and 7d rolling windows
     rolling_3d = fetch_rolling_sentiment(conn, target_date, days=3)
     rolling_7d = fetch_rolling_sentiment(conn, target_date, days=7)
+    baselines = fetch_volume_baselines(conn, target_date)
 
     # Aggregate 1d per coin
     coin_1d: dict[str, list[tuple[float, int]]] = {}
@@ -226,7 +244,7 @@ def build_signals_for_day(conn, target_date: date) -> list[dict]:
         volume_3d = len(scores_3d)
 
         # z-score vs 30d baseline
-        mean_vol, std_vol = fetch_volume_baseline(conn, target_date, slug)
+        mean_vol, std_vol = baselines.get(slug, NO_BASELINE)
         zscore = round((volume_1d - mean_vol) / std_vol, 4) if std_vol > 0 else 0.0
 
         events = coin_events.get(slug, set())
@@ -297,10 +315,10 @@ def upsert_signals(conn, rows: list[dict]):
     conn.commit()
 
 
-def run(from_date: str | None = None, to_date: str | None = None):
+def run(from_date: str | None = None, to_date: str | None = None, rebuild_all: bool = False):
     conn = get_db_conn()
 
-    days = fetch_days_to_process(conn, from_date, to_date)
+    days = fetch_days_to_process(conn, from_date, to_date, rebuild_all)
     log.info(f"Days to process: {len(days)} (from {days[0] if days else 'none'} to {days[-1] if days else 'none'})")
 
     total_rows = 0
@@ -319,9 +337,11 @@ def run(from_date: str | None = None, to_date: str | None = None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Aggregate sentiment → FE_NEWS_SIGNALS")
+    parser.add_argument("--all", action="store_true",
+                        help="Rebuild every day (default: only days changed since the last run)")
     parser.add_argument("--from-date", type=str, default=None,
-                        help="Start date YYYY-MM-DD (default: all available)")
+                        help="Start date YYYY-MM-DD")
     parser.add_argument("--to-date", type=str, default=None,
                         help="End date YYYY-MM-DD inclusive (default: today)")
     args = parser.parse_args()
-    run(from_date=args.from_date, to_date=args.to_date)
+    run(from_date=args.from_date, to_date=args.to_date, rebuild_all=args.all)
