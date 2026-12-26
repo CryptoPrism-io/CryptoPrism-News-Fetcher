@@ -121,8 +121,17 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
 
     # --- Dual-DB approach: price features from cp_backtest ---
     bt_conn = get_backtest_conn()
-    # Each table gets the day as a range: DATE("timestamp") = ... cannot use its index.
-    price_sql = """
+    # Each table is cut to the target day first, by a timestamp range its index can use: a
+    # filter on DATE("timestamp") read all ~2.7M rows of each of the five tables. The date
+    # casts in the session time zone, as DATE() does, so the rows are the same. Every row
+    # left is from that day, so the joins only need the slug.
+    one_day = '"timestamp" >= %(day)s::date AND "timestamp" < %(day)s::date + 1'
+    price_sql = f"""
+        WITH pct AS MATERIALIZED (SELECT * FROM "FE_PCT_CHANGE" WHERE {one_day}),
+             mom AS MATERIALIZED (SELECT * FROM "FE_MOMENTUM_SIGNALS" WHERE {one_day}),
+             osc AS MATERIALIZED (SELECT * FROM "FE_OSCILLATORS_SIGNALS" WHERE {one_day}),
+             tvv AS MATERIALIZED (SELECT * FROM "FE_TVV_SIGNALS" WHERE {one_day}),
+             rat AS MATERIALIZED (SELECT * FROM "FE_RATIOS_SIGNALS" WHERE {one_day})
         SELECT pct.slug, pct."timestamp",
                pct.m_pct_1d, pct.d_pct_cum_ret, pct.d_pct_var,
                pct.d_pct_cvar, pct.d_pct_vol_1d,
@@ -139,20 +148,11 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
                rat.v_rat_teynor_bin, rat.v_rat_common_sense_bin,
                rat.v_rat_information_bin, rat.v_rat_win_loss_bin,
                rat.m_rat_win_rate_bin, rat.m_rat_ror_bin, rat.d_rat_pain_bin
-        FROM "FE_PCT_CHANGE" pct
-        LEFT JOIN "FE_MOMENTUM_SIGNALS" mom
-            ON mom.slug = pct.slug AND DATE(mom."timestamp") = DATE(pct."timestamp")
-            AND mom."timestamp" >= %(day)s::date AND mom."timestamp" < %(day)s::date + 1
-        LEFT JOIN "FE_OSCILLATORS_SIGNALS" osc
-            ON osc.slug = pct.slug AND DATE(osc."timestamp") = DATE(pct."timestamp")
-            AND osc."timestamp" >= %(day)s::date AND osc."timestamp" < %(day)s::date + 1
-        LEFT JOIN "FE_TVV_SIGNALS" tvv
-            ON tvv.slug = pct.slug AND DATE(tvv."timestamp") = DATE(pct."timestamp")
-            AND tvv."timestamp" >= %(day)s::date AND tvv."timestamp" < %(day)s::date + 1
-        LEFT JOIN "FE_RATIOS_SIGNALS" rat
-            ON rat.slug = pct.slug AND DATE(rat."timestamp") = DATE(pct."timestamp")
-            AND rat."timestamp" >= %(day)s::date AND rat."timestamp" < %(day)s::date + 1
-        WHERE pct."timestamp" >= %(day)s::date AND pct."timestamp" < %(day)s::date + 1
+        FROM pct
+        LEFT JOIN mom ON mom.slug = pct.slug
+        LEFT JOIN osc ON osc.slug = pct.slug
+        LEFT JOIN tvv ON tvv.slug = pct.slug
+        LEFT JOIN rat ON rat.slug = pct.slug
         ORDER BY pct.slug
     """
     df = pd.read_sql(price_sql, bt_conn, params={"day": target_date})

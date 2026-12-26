@@ -130,6 +130,7 @@ def insert_articles(articles: list) -> dict:
         has_image, imageurl, upvotes, downvotes, fetched_at
     ) VALUES %s
     ON CONFLICT (url) DO NOTHING
+    RETURNING 1
     """
 
     conn = get_db_connection()
@@ -138,25 +139,14 @@ def insert_articles(articles: list) -> dict:
     stats = {"inserted": 0, "duplicates": 0, "errors": 0}
 
     try:
-        # Get count before insertion
-        cur.execute("SELECT COUNT(*) FROM cc_news")
-        count_before = cur.fetchone()[0]
-
-        # Execute batch insert
-        execute_values(cur, insert_sql, rows)
+        # RETURNING counts the new rows, instead of a COUNT(*) of all cc_news before and after
+        stats["inserted"] = len(execute_values(cur, insert_sql, rows, fetch=True))
         conn.commit()
-
-        # Get count after insertion
-        cur.execute("SELECT COUNT(*) FROM cc_news")
-        count_after = cur.fetchone()[0]
-
-        stats["inserted"] = count_after - count_before
         stats["duplicates"] = len(articles) - stats["inserted"]
 
         print(f"✅ Database insertion complete:")
         print(f"   - New articles inserted: {stats['inserted']}")
         print(f"   - Duplicates skipped: {stats['duplicates']}")
-        print(f"   - Total articles in DB: {count_after}")
 
     except Exception as e:
         conn.rollback()
