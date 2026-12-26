@@ -13,6 +13,7 @@ Usage:
 import argparse
 import logging
 import os
+import statistics
 from datetime import date, datetime, timedelta, timezone
 
 import psycopg2
@@ -119,36 +120,34 @@ def fetch_rolling_sentiment(conn, target_date: date, days: int) -> dict[str, lis
     return coin_scores
 
 
-def fetch_volume_baseline(conn, target_date: date, slug: str) -> tuple[float, float]:
-    """
-    Return (mean, std) of daily article counts for slug over past ZSCORE_WINDOW_DAYS.
-    Used to compute z-score. READ-ONLY.
-    """
-    window_start = target_date - timedelta(days=ZSCORE_WINDOW_DAYS)
+NO_BASELINE = (0.0, 1.0)
 
+
+def fetch_volume_baselines(conn, target_date: date) -> dict[str, tuple[float, float]]:
+    """
+    Return {slug: (mean, std)} of daily article counts over the past ZSCORE_WINDOW_DAYS.
+    One query for every coin; a coin with no articles is absent (see NO_BASELINE). READ-ONLY.
+    """
+    end = datetime.combine(target_date, datetime.min.time()).replace(tzinfo=timezone.utc)
     query = """
-        SELECT DATE(published_on) AS day, COUNT(*) AS cnt
-        FROM "FE_NEWS_SENTIMENT"
-        WHERE published_on >= %(start)s
-          AND published_on <  %(end)s
-          AND %(slug)s = ANY(coins_mentioned)
-        GROUP BY day
+        SELECT coin.slug, array_agg(coin.cnt) AS counts
+        FROM (
+            SELECT mentioned.slug, DATE(s.published_on) AS day, COUNT(*) AS cnt
+            FROM "FE_NEWS_SENTIMENT" s
+            CROSS JOIN LATERAL (SELECT DISTINCT unnest(s.coins_mentioned) AS slug) mentioned
+            WHERE s.published_on >= %(start)s AND s.published_on < %(end)s
+            GROUP BY 1, 2
+        ) coin
+        GROUP BY coin.slug
     """
-    with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
-        cur.execute(query, {
-            "start": datetime.combine(window_start, datetime.min.time()).replace(tzinfo=timezone.utc),
-            "end":   datetime.combine(target_date, datetime.min.time()).replace(tzinfo=timezone.utc),
-            "slug":  slug,
-        })
-        counts = [row["cnt"] for row in cur.fetchall()]
+    with conn.cursor() as cur:
+        cur.execute(query, {"start": end - timedelta(days=ZSCORE_WINDOW_DAYS), "end": end})
+        return {slug: volume_baseline(counts) for slug, counts in cur.fetchall()}
 
-    if not counts:
-        return 0.0, 1.0
 
-    import statistics
-    mean = statistics.mean(counts)
+def volume_baseline(counts: list[int]) -> tuple[float, float]:
     std = statistics.stdev(counts) if len(counts) > 1 else 1.0
-    return mean, max(std, 0.01)  # avoid div-by-zero
+    return statistics.mean(counts), max(std, 0.01)  # avoid div-by-zero
 
 
 def weighted_avg(scores_with_tiers: list[tuple[float, int]]) -> float:
@@ -173,6 +172,7 @@ def build_signals_for_day(conn, target_date: date) -> list[dict]:
     # Fetch 3d and 7d rolling windows
     rolling_3d = fetch_rolling_sentiment(conn, target_date, days=3)
     rolling_7d = fetch_rolling_sentiment(conn, target_date, days=7)
+    baselines = fetch_volume_baselines(conn, target_date)
 
     # Aggregate 1d per coin
     coin_1d: dict[str, list[tuple[float, int]]] = {}
@@ -226,7 +226,7 @@ def build_signals_for_day(conn, target_date: date) -> list[dict]:
         volume_3d = len(scores_3d)
 
         # z-score vs 30d baseline
-        mean_vol, std_vol = fetch_volume_baseline(conn, target_date, slug)
+        mean_vol, std_vol = baselines.get(slug, NO_BASELINE)
         zscore = round((volume_1d - mean_vol) / std_vol, 4) if std_vol > 0 else 0.0
 
         events = coin_events.get(slug, set())

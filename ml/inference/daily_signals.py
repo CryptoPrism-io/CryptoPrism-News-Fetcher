@@ -112,15 +112,16 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
         query = f"""
             SELECT {col_sql}
             FROM "mv_ml_inference_matrix"
-            WHERE DATE(timestamp) = %s
+            WHERE timestamp >= %(day)s::date AND timestamp < %(day)s::date + 1
             ORDER BY slug
         """
         with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
-            cur.execute(query, (target_date,))
+            cur.execute(query, {"day": target_date})
             return cur.fetchall()
 
     # --- Dual-DB approach: price features from cp_backtest ---
     bt_conn = get_backtest_conn()
+    # Each table gets the day as a range: DATE("timestamp") = ... cannot use its index.
     price_sql = """
         SELECT pct.slug, pct."timestamp",
                pct.m_pct_1d, pct.d_pct_cum_ret, pct.d_pct_var,
@@ -141,16 +142,20 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
         FROM "FE_PCT_CHANGE" pct
         LEFT JOIN "FE_MOMENTUM_SIGNALS" mom
             ON mom.slug = pct.slug AND DATE(mom."timestamp") = DATE(pct."timestamp")
+            AND mom."timestamp" >= %(day)s::date AND mom."timestamp" < %(day)s::date + 1
         LEFT JOIN "FE_OSCILLATORS_SIGNALS" osc
             ON osc.slug = pct.slug AND DATE(osc."timestamp") = DATE(pct."timestamp")
+            AND osc."timestamp" >= %(day)s::date AND osc."timestamp" < %(day)s::date + 1
         LEFT JOIN "FE_TVV_SIGNALS" tvv
             ON tvv.slug = pct.slug AND DATE(tvv."timestamp") = DATE(pct."timestamp")
+            AND tvv."timestamp" >= %(day)s::date AND tvv."timestamp" < %(day)s::date + 1
         LEFT JOIN "FE_RATIOS_SIGNALS" rat
             ON rat.slug = pct.slug AND DATE(rat."timestamp") = DATE(pct."timestamp")
-        WHERE DATE(pct."timestamp") = %s
+            AND rat."timestamp" >= %(day)s::date AND rat."timestamp" < %(day)s::date + 1
+        WHERE pct."timestamp" >= %(day)s::date AND pct."timestamp" < %(day)s::date + 1
         ORDER BY pct.slug
     """
-    df = pd.read_sql(price_sql, bt_conn, params=(target_date,))
+    df = pd.read_sql(price_sql, bt_conn, params={"day": target_date})
     bt_conn.close()
 
     if df.empty:
@@ -184,8 +189,8 @@ def fetch_today_features(conn, features: list[str], target_date: str) -> list[di
         cols_sql = ", ".join(news_cols)
         df_news = pd.read_sql(
             f'SELECT slug, {cols_sql} FROM "FE_NEWS_SIGNALS" '
-            f'WHERE DATE("timestamp") = %s',
-            conn, params=(target_date,),
+            f'WHERE "timestamp" >= %(day)s::date AND "timestamp" < %(day)s::date + 1',
+            conn, params={"day": target_date},
         )
         if not df_news.empty:
             df = df.merge(df_news, on="slug", how="left")

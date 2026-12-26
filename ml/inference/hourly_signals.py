@@ -112,9 +112,9 @@ def run(target_date: str | None = None):
             df_res = pd.read_sql(
                 'SELECT slug, AVG(beta_30d) as beta_30d, AVG(alpha_30d) as alpha_30d,'
                 '  SUM(residual_1h) as residual_1d, AVG(residual_vol_ratio) as residual_vol_ratio'
-                ' FROM "FE_BTC_RESIDUALS" WHERE DATE(timestamp) = %s'
+                ' FROM "FE_BTC_RESIDUALS" WHERE timestamp >= %(day)s::date AND timestamp < %(day)s::date + 1'
                 ' GROUP BY slug',
-                bt, params=(target_date,),
+                bt, params={"day": target_date},
             )
             df = df.merge(df_res, on="slug", how="left")
             bt.close()
