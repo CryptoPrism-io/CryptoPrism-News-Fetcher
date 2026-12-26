@@ -241,21 +241,19 @@ def insert_db(rows, table, create_table=True, conn=None):
         r["body_length"], r["has_image"], r["imageurl"], r["upvotes"],
         r["downvotes"], r["fetched_at"],
     ) for r in rows]
-    cur.execute(f"SELECT COUNT(*) FROM {table}")
-    before = cur.fetchone()[0]
-    execute_values(cur, f"""
+    # RETURNING counts the new rows. Two COUNT(*)s around the insert read all of cc_news twice
+    # every run, and also counted rows other writers added in between.
+    inserted = len(execute_values(cur, f"""
         INSERT INTO {table} (id,title,published_on,source,source_name,url,categories,
             tags,lang,body,body_length,has_image,imageurl,upvotes,downvotes,fetched_at)
         VALUES %s ON CONFLICT (url) DO NOTHING
-    """, vals)
+        RETURNING 1
+    """, vals, fetch=True))
     conn.commit()
-    cur.execute(f"SELECT COUNT(*) FROM {table}")
-    after = cur.fetchone()[0]
     cur.close()
     if own:
         conn.close()
-    inserted = after - before
-    print(f"   DB: inserted {inserted} new rows into {table} (total {after})")
+    print(f"   DB: inserted {inserted} new rows into {table}")
     return inserted
 
 
