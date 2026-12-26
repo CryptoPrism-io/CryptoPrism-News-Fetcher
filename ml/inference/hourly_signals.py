@@ -39,11 +39,13 @@ log = logging.getLogger(__name__)
 
 
 def fetch_regime(conn, target_date: str) -> dict:
-    """Get current regime state from composite detector."""
+    """The regime that applies to target_date."""
+    from ml.models.regime import MissingRegime, get_regime_for
     try:
-        from ml.models.regime import get_current_regime
-        decision = get_current_regime(conn)
-        return {"state": decision.regime_state, "confidence": decision.confidence}
+        state, confidence = get_regime_for(conn, target_date)
+        return {"state": state, "confidence": confidence}
+    except MissingRegime:
+        raise
     except Exception:
         return {"state": "range_bound", "confidence": 0.5}
 

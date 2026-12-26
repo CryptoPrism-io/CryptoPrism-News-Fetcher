@@ -377,15 +377,15 @@ def run(target_date: str | None = None):
         signal_scores = probs[:, 2] - probs[:, 0]  # P(buy) - P(sell)
 
         # Regime gating: adjust signal scores based on current market regime
+        from ml.models.regime import MissingRegime, get_regime_for
         try:
-            from ml.models.regime import get_current_regime
             from ml.models.train_ensemble import apply_regime_gating
-            regime_decision = get_current_regime(conn)
-            regime = regime_decision.regime_state
-            regime_conf = regime_decision.confidence
+            regime, regime_conf = get_regime_for(conn, target_date)
             for i in range(len(signal_scores)):
                 signal_scores[i] = apply_regime_gating(float(signal_scores[i]), regime, regime_conf)
             log.info(f"Regime gating applied: {regime} (confidence={regime_conf:.2f})")
+        except MissingRegime:
+            raise
         except Exception as e:
             log.warning(f"Regime gating skipped: {e}")
 
