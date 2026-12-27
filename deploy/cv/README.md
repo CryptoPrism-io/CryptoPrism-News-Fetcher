@@ -12,3 +12,11 @@ during evaluation with in-memory cache).
 
 If the remote git build context fails, clone the repo on the VM and point the
 compose `build.context` at the local path instead.
+
+## Connection guard
+
+cv leaks connections, and enough of them slow every app on the VM. `restart-if-leaking.sh` runs hourly
+and restarts cv above 600 open sockets (about every three days, 20 seconds of downtime). To install:
+
+    sudo cp deploy/systemd/cv-guard.* /etc/systemd/system/
+    sudo systemctl daemon-reload && sudo systemctl enable --now cv-guard.timer

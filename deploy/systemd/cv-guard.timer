@@ -1,0 +1,10 @@
+[Unit]
+Description=Check cv for leaked connections every hour
+
+[Timer]
+# cv-ingester reads from cv at :00 and :30, so stay clear of both.
+OnCalendar=*:15
+Persistent=true
+
+[Install]
+WantedBy=timers.target
