@@ -11,7 +11,7 @@
 
 ## AS-DEPLOYED (provisioned via AWS CLI 2026-07-22)
 This runbook was executed via CLI, not by hand. Resources created:
-- EC2 **`i-02b1b632026b06d9b`** — t3.small, Ubuntu 24.04, 30 GB, IMDSv2, public
+- EC2 **`i-09f7d56c2d5cc56f9`** — t3.small, Ubuntu 24.04, 30 GB, IMDSv2, public
   `13.218.44.198` / private `172.31.91.167`, subnet `subnet-0f7e2e3254ca1191b` (us-east-1b).
 - SG **`sg-067bc66da8e718509`** (`cv-ingester-sg`) — no inbound; egress all.
 - IAM **`cv-ingester-role`** / profile **`cv-ingester-profile`** — SSM core +
@@ -20,9 +20,9 @@ This runbook was executed via CLI, not by hand. Resources created:
 - 8 GB swap on the VM so the cv Next.js build (wants ~8 GB) survives on 2 GB RAM.
 
 ## Operate via SSM (no SSH)
-    aws ssm start-session --target i-02b1b632026b06d9b        # interactive shell
+    aws ssm start-session --target i-09f7d56c2d5cc56f9        # interactive shell
     # or one-off:
-    aws ssm send-command --instance-ids i-02b1b632026b06d9b \
+    aws ssm send-command --instance-ids i-09f7d56c2d5cc56f9 \
       --document-name AWS-RunShellScript \
       --parameters commands='journalctl -u cv-ingester.service --no-pager | tail -30'
 
