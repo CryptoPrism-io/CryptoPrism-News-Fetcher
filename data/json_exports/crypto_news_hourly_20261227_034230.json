@@ -1,0 +1,32 @@
+{
+  "Type": 100,
+  "Message": "News from last 1 hour(s)",
+  "Data": [
+    {
+      "id": "81683448",
+      "guid": "https://en.coinotag.com/killa-bitcoin-btc-2027-recovery-high-80k-mcglone",
+      "published_on": 1798341915,
+      "imageurl": "https://resources.cryptocompare.com/news/77/81683448.jpeg",
+      "title": "Killa Sees Bitcoin (BTC) at High $80,000s in 2027",
+      "url": "https://en.coinotag.com/killa-bitcoin-btc-2027-recovery-high-80k-mcglone",
+      "body": "Digital-asset analyst Killa expects Bitcoin (BTC) to recover into the high $80,000s in 2027, while strategist Mike McGlone warns the downtrend still has fuel.",
+      "tags": "Crypto News",
+      "lang": "EN",
+      "upvotes": "0",
+      "downvotes": "0",
+      "categories": "BTC|CRYPTOCURRENCY",
+      "source_info": {
+        "name": "CoinOtag",
+        "img": "https://resources.cryptocompare.com/news/77/default.png",
+        "lang": "EN"
+      },
+      "source": "coinotag"
+    }
+  ],
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1798339350,
+    "time_range_start": "2026-12-27 02:42:30",
+    "time_range_end": "2026-12-27 03:42:30"
+  }
+}
