@@ -1,0 +1,7 @@
+[Unit]
+Description=Restart cv when it leaks connections
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/cpio-news-fetcher/deploy/cv/restart-if-leaking.sh
