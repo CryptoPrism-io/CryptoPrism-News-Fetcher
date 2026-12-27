@@ -21,7 +21,7 @@ permissions:
 
 env:
   AWS_REGION: us-east-1
-  INSTANCE_ID: i-02b1b632026b06d9b
+  INSTANCE_ID: i-09f7d56c2d5cc56f9
 
 jobs:
   deploy:
