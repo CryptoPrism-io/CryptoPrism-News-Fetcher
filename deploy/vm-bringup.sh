@@ -13,8 +13,9 @@ docker compose up -d || { echo "FATAL: compose up failed"; exit 1; }
 
 cp "$REPO/deploy/systemd/cv-ingester.service" /etc/systemd/system/
 cp "$REPO/deploy/systemd/cv-ingester.timer" /etc/systemd/system/
+cp "$REPO/deploy/systemd/cv-guard.service" "$REPO/deploy/systemd/cv-guard.timer" /etc/systemd/system/
 systemctl daemon-reload
-systemctl enable --now cv-ingester.timer
+systemctl enable --now cv-ingester.timer cv-guard.timer
 
 # wait for cv to serve, warm the Redis-backed feed cache, then one ingest.
 # cv bot-blocks by User-Agent, so send a browser UA (+ Sec-Fetch-Site for full access).
