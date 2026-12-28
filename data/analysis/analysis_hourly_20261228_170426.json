@@ -1,0 +1,70 @@
+{
+  "timestamp": "20261228_170426",
+  "fetch_params": {
+    "hours_back": 1,
+    "timestamp_threshold": 1798473866,
+    "time_range_start": "2026-12-28 16:04:26",
+    "time_range_end": "2026-12-28 17:04:26"
+  },
+  "total_articles": 20,
+  "unique_sources": 10,
+  "unique_categories": 22,
+  "unique_tags": 46,
+  "body_stats": {
+    "avg_length": 2466.25,
+    "min_length": 88,
+    "max_length": 5868
+  },
+  "image_percentage": 100.0,
+  "date_range": {
+    "oldest": "2026-12-28 16:04:26",
+    "newest": "2026-12-28 17:02:23",
+    "time_span_minutes": 57.95
+  },
+  "top_sources": {
+    "Coinpaper": 4,
+    "CoinOtag": 4,
+    "ZyCrypto": 2,
+    "Decrypt": 2,
+    "Cryptopolitan": 2,
+    "cryptonews": 2,
+    "AMB Crypto": 1,
+    "TimesTabloid": 1,
+    "Cointelegraph": 1,
+    "BitcoinSistemi": 1
+  },
+  "top_categories": {
+    "CRYPTOCURRENCY": 17,
+    "MARKET": 10,
+    "TRADING": 8,
+    "BTC": 8,
+    "BUSINESS": 6,
+    "EXCHANGE": 5,
+    "BLOCKCHAIN": 4,
+    "ETH": 3,
+    "FIAT": 3,
+    "TECHNOLOGY": 2,
+    "MACROECONOMICS": 2,
+    "SECURITY INCIDENTS": 2,
+    "XRP": 1,
+    "SOL": 1,
+    "ARKM": 1
+  },
+  "top_tags": {
+    "News": 11,
+    "Crypto": 4,
+    "Crypto News": 4,
+    "Markets": 2,
+    "Cryptocurrency News": 2,
+    "DeFi": 2,
+    "Ethereum News": 2,
+    "ETHUSD": 2,
+    "ETHUSDT": 2,
+    "": 2,
+    "Ethereum": 1,
+    "Featured": 1,
+    "analyst": 1,
+    "Institutional Investors": 1,
+    "Market Capitalization": 1
+  }
+}
